@@ -66,18 +66,22 @@ nav .links a{text-decoration:none;white-space:nowrap;padding:10px 0}
 nav .links a:hover{color:var(--red)}
 .lang{flex:none;font:700 15px "IBM Plex Sans Arabic","Instrument Sans",sans-serif;min-height:40px;padding:0 14px;border:2px solid var(--line);background:var(--ink);color:var(--bg);cursor:pointer}
 .lang:hover{background:var(--red);border-color:var(--red);color:#fff}
-@media(max-width:700px){nav b{display:none}nav .in{gap:14px}nav .links{gap:14px;margin-inline-end:auto}}
+html:lang(ar) nav .links{font-size:15.5px;gap:22px}
+html:lang(ar) nav b{font-family:"IBM Plex Sans Arabic",sans-serif;font-weight:700;font-size:21px}
+@media(max-width:700px){nav b{display:none}nav .in{gap:12px}nav .links{gap:16px;margin-inline-end:auto}html:lang(ar) nav .links{gap:16px;font-size:15px}.lang{padding:0 12px}}
+@media(max-width:440px){nav .links a[href="#path"]{display:none}}
 </style>
-<nav><div class="in"><b data-ar="نورة الشبل">NORAH ALSHEBEL</b><div class="links"><a href="#path" data-ar="مساري">My path</a><a href="#story" data-ar="القصة">Story</a><a href="#next" data-ar="الحوكمة">GRC</a><a href="#skills" data-ar="المهارات">Skills</a><a href="#contact" data-ar="تواصل">Contact</a></div><button class="lang" id="lang" type="button" lang="ar">عربي</button></div></nav>
+<nav><div class="in"><b data-ar="نورة الشبل">NORAH ALSHEBEL</b><div class="links"><a href="#path" data-ar="المسيرة">My path</a><a href="#story" data-ar="القصة">Story</a><a href="#next" data-ar="الحوكمة">GRC</a><a href="#skills" data-ar="المهارات">Skills</a><a href="#contact" data-ar="التواصل">Contact</a></div><button class="lang" id="lang" type="button" lang="ar">عربي</button></div></nav>
 
 <style>
 .hero{padding-bottom:0}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,4vw,56px);align-items:end}
-.eyebrow{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:15px;color:var(--red);margin-bottom:14px}
+.eyebrow{display:flex;align-items:center;gap:12px;font-weight:700;font-size:clamp(16px,1.6vw,19px);color:var(--red);margin:18px 0 0}
 .eyebrow::before{content:"";width:28px;height:3px;background:var(--red)}
 .hero h1{font-size:clamp(64px,10vw,134px);line-height:.86;letter-spacing:-.01em}
 html:lang(ar) .hero h1{font-size:clamp(60px,9vw,118px);line-height:1.1;letter-spacing:0}
-.hero .role{font-size:clamp(19px,2.2vw,24px);font-weight:700;margin:18px 0 10px}
+.hero .role{font-size:clamp(19px,2.2vw,24px);font-weight:700;margin:8px 0 10px}
+.hero .role span{white-space:nowrap}
 .hero .hook{font-family:"Sofia Sans Condensed","IBM Plex Sans Arabic",Arial,sans-serif;font-weight:800;font-size:clamp(26px,3vw,36px);line-height:1.08;margin:0 0 14px;max-width:20ch}
 html:lang(ar) .hero .hook{font-weight:700;line-height:1.4}
 .hero .hook em{font-style:normal;color:var(--red)}
@@ -92,12 +96,12 @@ html.js .hero .txt>:nth-child(2){animation-delay:.08s}html.js .hero .txt>:nth-ch
 </style>
 <header class="band hero"><div class="wrap">
  <div class="txt">
-  <div class="eyebrow" data-ar="خريجة علوم حاسب">Computer Science Graduate</div>
   <h1 data-ar="نورة<br>الشبل">Norah<br>AlShebel</h1>
-  <p class="role" data-ar="أمن المعلومات · الحوكمة والمخاطر والامتثال · تحليل البيانات">Information Security · GRC · Data Analysis</p>
-  <p class="hook" data-ar="أحوّل المشاكل المعقدة إلى <em>أنظمة آمنة تعمل بكفاءة.</em>">I turn messy problems into <em>secure, working systems.</em></p>
-  <p class="lead" data-ar="أقرأ المشكلة من خلال البيانات، وأحلّها ببناء الأنظمة، ثم أحمي ما أبنيه. وكل محطة في مسيرتي أضافت طبقة من هذه الطبقات.">I read problems through data, solve them by building systems, and protect what I build. Every role I've held added one more of those layers.</p>
-  <div class="btns"><a class="btn main" href="#story" data-ar="اقرأ قصتي">Read my story</a><a class="btn" href="https://www.linkedin.com/in/norah-alshebel-2025norah2002">LinkedIn</a></div>
+  <div class="eyebrow" data-ar="خريجة علوم الحاسب">Computer Science Graduate</div>
+  <p class="role" data-ar="<span>أمن المعلومات ·</span> <span>الحوكمة والمخاطر والامتثال ·</span> <span>تحليل البيانات</span>"><span>Information Security ·</span> <span>GRC ·</span> <span>Data Analysis</span></p>
+  <p class="hook" data-ar="أحوّل المشكلات المعقّدة إلى <em>أنظمة آمنة وفعّالة.</em>">I turn messy problems into <em>secure, working systems.</em></p>
+  <p class="lead" data-ar="أفهم المشكلة من خلال البيانات، وأعالجها ببناء الأنظمة، ثم أحمي ما أبنيه. وقد أضافت كل محطة في مسيرتي إحدى هذه الطبقات.">I read problems through data, solve them by building systems, and protect what I build. Every role I've held added one more of those layers.</p>
+  <div class="btns"><a class="btn main" href="#story" data-ar="تعرّف على مسيرتي">Read my story</a><a class="btn" href="https://www.linkedin.com/in/norah-alshebel-2025norah2002">LinkedIn</a></div>
  </div>
  <figure class="slab">
   <svg viewBox="0 0 640 400" role="img" aria-label="Three connected layers: analyzing data in a dashboard, building a mobile app, and securing it with a shield, leading next to governance, risk and compliance">
@@ -137,7 +141,7 @@ html.js .hero .txt>:nth-child(2){animation-delay:.08s}html.js .hero .txt>:nth-ch
     <text x="320" y="351" text-anchor="middle" font-size="17" font-weight="700" fill="#ff4a1c">Next: Governance, Risk &amp; Compliance</text>
    </g>
   </svg>
-  <figcaption data-ar="ثلاث طبقات أتعامل بها مع كل مشكلة: البيانات، والأنظمة، والأمن.">Three layers I bring to every problem: data, systems, and security.</figcaption>
+  <figcaption data-ar="ثلاث ركائز أنطلق منها في معالجة أي مشكلة: البيانات، والأنظمة، والأمن.">Three layers I bring to every problem: data, systems, and security.</figcaption>
  </figure>
 </div></header>
 
@@ -150,10 +154,10 @@ html.js .hero .txt>:nth-child(2){animation-delay:.08s}html.js .hero .txt>:nth-ch
 @media(max-width:760px){.stats .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 <section class="band stats" style="padding-block:clamp(28px,4vw,48px)"><div class="wrap">
- <div class="stat"><b><i class="dot"></i><em style="font-style:normal" data-ar="يوميًا">Live</em></b><span data-ar="منصة بنيتها وأطلقتها، ويعتمد عليها العمل">A platform I built and launched, in daily use</span></div>
- <div class="stat"><b data-count="2">2</b><span data-ar="تطبيقا جوال: واحد صحي، وآخر للعمليات الميدانية">Mobile apps built: one for health, one for field operations</span></div>
- <div class="stat"><b data-count="100" data-suffix="+">100+</b><span data-ar="متدرب في ورشة Power BI تطبيقية قدّمتها">People I trained in a hands-on Power BI workshop</span></div>
- <div class="stat"><b data-count="8">8</b><span data-ar="شهادات من Microsoft وCisco وIBM وأكاديمية طويق">Certifications from Microsoft, Cisco, IBM, and Tuwaiq</span></div>
+ <div class="stat"><b><i class="dot"></i><em style="font-style:normal" data-ar="يوميًا">Live</em></b><span data-ar="منصة صمّمتها وأطلقتها، ويعتمد عليها سير العمل">A platform I built and launched, in daily use</span></div>
+ <div class="stat"><b data-count="2">2</b><span data-ar="تطبيقان للجوال: أحدهما صحي، والآخر للعمليات الميدانية">Mobile apps built: one for health, one for field operations</span></div>
+ <div class="stat"><b data-count="100" data-suffix="+">100+</b><span data-ar="مشارك في ورشة تطبيقية قدّمتها عن Power BI">People I trained in a hands-on Power BI workshop</span></div>
+ <div class="stat"><b data-count="8">8</b><span data-ar="شهادات مهنية من Microsoft وCisco وIBM وأكاديمية طويق">Certifications from Microsoft, Cisco, IBM, and Tuwaiq</span></div>
 </div></section>
 
 <style>
@@ -175,9 +179,9 @@ html:not(.js) .pathsvg .ln{stroke-dashoffset:0}html:not(.js) .pathsvg .fut,html:
 @media(max-width:480px){.pathgrid{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band" id="path"><div class="wrap">
- <span class="chap" data-ar="كيف يترابط كل شيء">How it all connects</span>
- <h2 data-ar="مسار واحد، وأربع مهارات تبني على بعضها">One path, four skills that build on each other</h2>
- <p class="lead" data-ar="كل خطوة أعطتني ما أحتاجه للخطوة التالية. لهذا أستطيع تحليل المشكلة، وبناء الحل، وتأمينه، والآن حوكمته.">Each step gave me what I needed for the next. That's why I can analyze a problem, build the fix, secure it, and now, govern it.</p>
+ <span class="chap" data-ar="الترابط بين المهارات">How it all connects</span>
+ <h2 data-ar="مسار واحد، وأربع مهارات يكمّل بعضها بعضًا">One path, four skills that build on each other</h2>
+ <p class="lead" data-ar="كل خطوة منحتني ما أحتاجه للخطوة التي تليها؛ لذلك أستطيع تحليل المشكلة، وبناء الحل، وتأمينه، وأتجه الآن إلى حوكمته.">Each step gave me what I needed for the next. That's why I can analyze a problem, build the fix, secure it, and now, govern it.</p>
  <svg class="pathsvg" viewBox="0 0 1200 130" role="img" aria-label="Path from data, to building systems, to securing them, to governance, risk and compliance next">
   <path class="ln" d="M60 64H870" stroke="var(--ink)" stroke-width="5"/>
   <path class="fut" d="M870 64H1140" stroke="var(--red)" stroke-width="5" stroke-dasharray="14 10"/>
@@ -189,10 +193,10 @@ html:not(.js) .pathsvg .ln{stroke-dashoffset:0}html:not(.js) .pathsvg .fut,html:
   </g>
  </svg>
  <div class="pathgrid">
-  <div><b data-ar="أرى المشكلة">See the problem</b><span data-ar="تحليل البيانات وPower BI وSQL وTableau. فهم ما تقوله الأرقام فعلًا.">Data analysis, Power BI, SQL, Tableau. Finding what the numbers are really saying.</span></div>
-  <div><b data-ar="أبني الحل">Build the solution</b><span data-ar="جمع المتطلبات، وتصميم الواجهات، وقواعد البيانات، والذكاء الاصطناعي. تحويل الاحتياج الحقيقي إلى أنظمة يستخدمها الناس.">Requirements, UI/UX, databases, AI. Turning real needs into systems people use.</span></div>
-  <div><b data-ar="أحميه">Protect it</b><span data-ar="أمن البريد الإلكتروني، والتحكم في الصلاحيات، والشبكات. حماية الأنظمة والبيانات.">Email security, access control, networks. Keeping systems and data safe.</span></div>
-  <div class="nx"><b data-ar="أحوكمه: الخطوة القادمة">Govern it: next</b><span data-ar="الحوكمة والمخاطر والامتثال. جعل الأمن قابلًا للقياس والإدارة ومتوافقًا مع المعايير.">Governance, risk &amp; compliance. Making security measurable, managed, and compliant.</span></div>
+  <div><b data-ar="فهم المشكلة">See the problem</b><span data-ar="تحليل البيانات باستخدام Power BI وSQL وTableau، واستخلاص ما تكشفه الأرقام فعلًا.">Data analysis, Power BI, SQL, Tableau. Finding what the numbers are really saying.</span></div>
+  <div><b data-ar="بناء الحل">Build the solution</b><span data-ar="جمع المتطلبات، وتصميم الواجهات، وقواعد البيانات، والذكاء الاصطناعي؛ لتحويل الاحتياجات الفعلية إلى أنظمة يستخدمها الناس.">Requirements, UI/UX, databases, AI. Turning real needs into systems people use.</span></div>
+  <div><b data-ar="حماية الحل">Protect it</b><span data-ar="أمن البريد الإلكتروني، وإدارة الصلاحيات، والشبكات؛ لحماية الأنظمة والبيانات.">Email security, access control, networks. Keeping systems and data safe.</span></div>
+  <div class="nx"><b data-ar="حوكمة الأمن: الخطوة القادمة">Govern it: next</b><span data-ar="الحوكمة والمخاطر والامتثال؛ ليصبح الأمن قابلًا للقياس والإدارة، ومتوافقًا مع المعايير.">Governance, risk &amp; compliance. Making security measurable, managed, and compliant.</span></div>
  </div>
 </div></section>
 
@@ -222,16 +226,16 @@ html:lang(ar) .trio h4{font-size:18px}
 <section class="band story" id="story"><div class="wrap">
  <span class="chap" data-ar="القصة">The story</span>
  <h2 data-ar="من الأرقام إلى أنظمة آمنة">From numbers to secure systems</h2>
- <p class="lead" style="margin-bottom:28px" data-ar="أربعة فصول، كل فصل يضيف طبقة جديدة لما قبله.">Four chapters, each one adding a new layer to the last.</p>
+ <p class="lead" style="margin-bottom:28px" data-ar="أربعة فصول، يضيف كلٌّ منها طبقة جديدة إلى ما قبله.">Four chapters, each one adding a new layer to the last.</p>
 
  <article class="ch first">
   <div>
    <div class="when" data-ar="الفصل الأول · 2024">Chapter one · 2024</div>
-   <h3 data-ar="تعلّمت أن أرى المشكلة">Learning to see the problem</h3>
-   <div class="org" data-ar="متدربة · أمانة المدينة المنورة">Intern · Madinah Municipality</div>
-   <p data-ar="أول تعامل لي مع بيانات حقيقية. حلّلت بيانات مؤسسية في Excel وحوّلتها إلى لوحات Power BI تجعل الرؤى واضحة وقابلة للتنفيذ.">My first real data. I analyzed institutional data in Excel and turned it into Power BI dashboards that made the insights easy to act on.</p>
-   <p data-ar="وأجريت أبحاث تجربة المستخدم وصمّمت واجهات في Figma بالتعاون مع المطورين. وهناك تعلّمت أن الحل الجيد يبدأ من الناس الذين سيستخدمونه.">I also did UX research and designed front-end interfaces in Figma with the developers. That's where I learned that a good solution starts with the people who use it.</p>
-   <ul class="tags"><li>Excel</li><li>Power BI</li><li data-ar="أبحاث تجربة المستخدم">UX research</li><li>Figma</li></ul>
+   <h3 data-ar="البداية: أن أرى المشكلة بوضوح">Learning to see the problem</h3>
+   <div class="org" data-ar="متدربة · أمانة منطقة المدينة المنورة">Intern · Madinah Municipality</div>
+   <p data-ar="كانت هذه أول تجربة لي مع بيانات حقيقية؛ إذ حلّلت بيانات مؤسسية في Excel، وحوّلتها إلى لوحات معلومات في Power BI تُبرز النتائج وتيسّر اتخاذ القرار.">My first real data. I analyzed institutional data in Excel and turned it into Power BI dashboards that made the insights easy to act on.</p>
+   <p data-ar="كما أجريت أبحاثًا في تجربة المستخدم، وصمّمت واجهات أمامية في Figma بالتعاون مع فريق التطوير. ومن هناك أدركت أن الحل الجيد يبدأ من المستخدم نفسه.">I also did UX research and designed front-end interfaces in Figma with the developers. That's where I learned that a good solution starts with the people who use it.</p>
+   <ul class="tags"><li>Excel</li><li>Power BI</li><li data-ar="تجربة المستخدم">UX research</li><li>Figma</li></ul>
   </div>
   <div class="art panel">
    <svg viewBox="0 0 560 340" role="img" aria-label="A spreadsheet of raw data turning into a Power BI dashboard, with a UX process from user research to Figma design to development">
@@ -267,7 +271,7 @@ html:lang(ar) .trio h4{font-size:18px}
      <g text-anchor="middle" font-size="14" font-weight="700" fill="#fff"><text x="99" y="310">User research</text><text x="280" y="310">Figma design</text><text x="461" y="310">With developers</text></g>
     </g>
    </svg>
-   <p class="pcap" data-ar="بيانات خام تدخل، وقرارات واضحة تخرج. وتصميم يبدأ من المستخدم.">Raw data in, clear decisions out. And design that starts with the user.</p>
+   <p class="pcap" data-ar="من بيانات خام إلى قرارات واضحة، وتصميم ينطلق من احتياج المستخدم.">Raw data in, clear decisions out. And design that starts with the user.</p>
   </div>
  </article>
 
@@ -275,14 +279,14 @@ html:lang(ar) .trio h4{font-size:18px}
   <div>
    <div class="when" data-ar="الفصل الثاني · 2025">Chapter two · 2025</div>
    <span class="grad" data-ar="مشروع التخرج · جامعة طيبة">Graduation project · Taibah University</span>
-   <h3 data-ar="BASSER: أول تطبيق جوال أبنيه، في المجال الصحي">BASSER: my first mobile app, built for health</h3>
-   <p data-ar="لمشروع التخرج، بنينا <b>تطبيق جوال صحي</b> يساعد الوالدين على ملاحظة العلامات المبكرة للتوحد. يرفع الوالد مقطعًا قصيرًا لطفله، ويبحث <b>نموذج تعلّم عميق YOLOv11</b> عن الحركات المتكررة مثل التأرجح ورفرفة اليدين وهز الرأس، ثم يعرض نسبة احتمال مع توجيهات.">For my graduation project, we built a <b>mobile health app</b> that helps parents notice early signs of autism. A parent uploads a short video of their child, and a <b>YOLOv11 deep learning model</b> looks for repetitive movements such as rocking, hand flapping, and head shaking, then returns a likelihood score with guidance.</p>
-   <p data-ar="كانت أول مرة آخذ فيها فكرة حتى تصبح تطبيق جوال يعمل فعلًا. ولم تكن الأخيرة: في <a class='link' href='#ch4'>الفصل الرابع</a> بنيت تطبيق جوال ثانيًا، هذه المرة للعمليات الميدانية.">It was my first time taking an idea all the way to a working mobile product. It wouldn't be the last: in <a class="link" href="#ch4">chapter four</a>, I build a second mobile app, this time for real field operations.</p>
+   <h3 data-ar="BASSER: تطبيقي الأول للجوال في المجال الصحي">BASSER: my first mobile app, built for health</h3>
+   <p data-ar="في مشروع التخرج، طوّرنا <b>تطبيقًا صحيًا للجوال</b> يساعد الأسر على رصد المؤشرات المبكرة لاضطراب طيف التوحد. يرفع وليّ الأمر مقطع فيديو قصيرًا لطفله، فيحلّل <b>نموذج تعلّم عميق (YOLOv11)</b> الحركات المتكررة، مثل التأرجح ورفرفة اليدين وهزّ الرأس، ثم يعرض نسبة الاحتمال مع إرشادات للخطوة التالية.">For my graduation project, we built a <b>mobile health app</b> that helps parents notice early signs of autism. A parent uploads a short video of their child, and a <b>YOLOv11 deep learning model</b> looks for repetitive movements such as rocking, hand flapping, and head shaking, then returns a likelihood score with guidance.</p>
+   <p data-ar="كانت تلك أول مرة أنقل فيها فكرة إلى تطبيق يعمل فعليًا، ولم تكن الأخيرة؛ ففي <a class='link' href='#ch4'>الفصل الرابع</a> طوّرت تطبيقًا ثانيًا للجوال، وهذه المرة للعمليات الميدانية.">It was my first time taking an idea all the way to a working mobile product. It wouldn't be the last: in <a class="link" href="#ch4">chapter four</a>, I build a second mobile app, this time for real field operations.</p>
    <ul class="tags"><li data-ar="تطبيق جوال">Mobile app</li><li data-ar="الصحة الرقمية">Digital health</li><li>Python</li><li>YOLOv11</li><li data-ar="الرؤية الحاسوبية">Computer vision</li><li data-ar="التعلم العميق">Deep learning</li></ul>
   </div>
   <div class="vid">
    <video controls preload="none" poster="basser-poster.jpg" playsinline><source src="basser-demo.mp4" type="video/mp4"></video>
-   <p data-ar="شاهد العرض: التسجيل، ورفع المقطع، وظهور النتيجة.">Watch the demo: sign up, upload a clip, get the result.</p>
+   <p data-ar="شاهد العرض التوضيحي: التسجيل، ثم رفع المقطع، ثم ظهور النتيجة.">Watch the demo: sign up, upload a clip, get the result.</p>
    <div class="thumbs"><img src="basser-34.jpg" alt="BASSER sign-up screen with input validation" loading="lazy"><img src="basser-64.jpg" alt="BASSER uploading a video clip" loading="lazy"><img src="basser-104.jpg" alt="BASSER analysis result with likelihood score" loading="lazy"></div>
   </div>
  </article>
@@ -290,12 +294,12 @@ html:lang(ar) .trio h4{font-size:18px}
  <article class="ch">
   <div>
    <div class="when" data-ar="الفصل الثالث · 2025 – 2026">Chapter three · 2025 – 2026</div>
-   <h3 data-ar="تعمّقت أكثر: بحث وبيانات وعمل جماعي">Going deeper: research, data, and teamwork</h3>
+   <h3 data-ar="مرحلة التعمّق: البحث والبيانات والعمل الجماعي">Going deeper: research, data, and teamwork</h3>
    <div class="org" data-ar="مهندسة حاسب · مدينة الملك عبدالعزيز للعلوم والتقنية (كاكست)">Computer Engineer · King Abdulaziz City for Science and Technology (KACST)</div>
-   <p data-ar="في كاكست، دخلت مجال <b>الأمن السيبراني</b> لأول مرة، وساهمت في بحث لاكتشاف التهديدات من مراجعة الأدبيات حتى اختبار البيانات.">At KACST, I stepped into <b>cybersecurity</b> for the first time, contributing to threat detection research from literature review to dataset testing.</p>
-   <p data-ar="صمّمت لوحات Power BI لمتابعة مؤشرات الأداء على بيانات المؤسسة، ثم علّمت غيري: قدّمت ورشة Power BI تطبيقية لأكثر من <b>100 مشارك</b>.">I designed Power BI dashboards to track KPIs on enterprise data, and then taught others: I ran a hands-on Power BI workshop for <b>100+ participants</b>.</p>
-   <p data-ar="وكنت ضمن الفريق الذي طوّر <b>أفاتار رقمي ثلاثي الأبعاد صُمّم ليكون متحدثًا رسميًا بالذكاء الاصطناعي</b>، وساهمت فيه من البحث والتخطيط إلى النمذجة في Blender والربط الأولي مع روبوت المحادثة.">I was also part of the team developing a <b>3D digital avatar designed as an official AI spokesperson</b>, contributing from research and planning to modeling in Blender and initial chatbot integration.</p>
-   <ul class="tags"><li data-ar="بحث اكتشاف التهديدات">Threat detection research</li><li>Power BI</li><li data-ar="مؤشرات الأداء">KPIs</li><li data-ar="التدريب">Training</li><li data-ar="العمل الجماعي">Teamwork</li><li>Blender</li></ul>
+   <p data-ar="في كاكست كانت أولى خطواتي في <b>الأمن السيبراني</b>؛ إذ شاركت في بحث لاكتشاف التهديدات، بدءًا من مراجعة الدراسات السابقة وحتى اختبار مجموعات البيانات.">At KACST, I stepped into <b>cybersecurity</b> for the first time, contributing to threat detection research from literature review to dataset testing.</p>
+   <p data-ar="وصمّمت لوحات معلومات في Power BI لمتابعة مؤشرات الأداء على بيانات المنشأة، ثم نقلت هذه المعرفة إلى غيري من خلال ورشة تطبيقية قدّمتها لأكثر من <b>100 مشارك</b>.">I designed Power BI dashboards to track KPIs on enterprise data, and then taught others: I ran a hands-on Power BI workshop for <b>100+ participants</b>.</p>
+   <p data-ar="كما كنت ضمن الفريق الذي طوّر <b>شخصية رقمية ثلاثية الأبعاد لتكون متحدثًا رسميًا مدعومًا بالذكاء الاصطناعي</b>، وأسهمت فيها من البحث والتخطيط إلى النمذجة في Blender والربط الأولي مع روبوت المحادثة.">I was also part of the team developing a <b>3D digital avatar designed as an official AI spokesperson</b>, contributing from research and planning to modeling in Blender and initial chatbot integration.</p>
+   <ul class="tags"><li data-ar="أبحاث اكتشاف التهديدات">Threat detection research</li><li>Power BI</li><li data-ar="مؤشرات الأداء">KPIs</li><li data-ar="التدريب">Training</li><li data-ar="العمل الجماعي">Teamwork</li><li>Blender</li></ul>
   </div>
   <div class="trio">
    <div>
@@ -308,7 +312,7 @@ html:lang(ar) .trio h4{font-size:18px}
      <circle cx="130" cy="118" r="24" fill="none" stroke="#ff4a1c" stroke-width="5"/>
      <path d="M147 135l24 24" stroke="#fff" stroke-width="9" stroke-linecap="round"/>
     </svg>
-    <h4 data-ar="بحث اكتشاف التهديدات">Threat detection research</h4><p data-ar="من مراجعة الأدبيات حتى اختبار البيانات">From literature review to dataset testing</p>
+    <h4 data-ar="أبحاث اكتشاف التهديدات">Threat detection research</h4><p data-ar="من مراجعة الدراسات إلى اختبار البيانات">From literature review to dataset testing</p>
    </div>
    <div>
     <svg viewBox="0 0 240 180" role="img" aria-label="Power BI workshop: a chart on a screen in front of an audience">
@@ -334,7 +338,7 @@ html:lang(ar) .trio h4{font-size:18px}
      <rect x="138" y="36" width="72" height="7" fill="#111"/><rect x="138" y="50" width="54" height="7" fill="#bbb"/><rect x="138" y="64" width="38" height="7" fill="#ff4a1c"/>
      <g fill="none" stroke="#8a817c" stroke-width="2"><path d="M168 130l22-12 22 12v26l-22 12-22-12zM168 130l22 12 22-12M190 142v26"/></g>
     </svg>
-    <h4 data-ar="أفاتار متحدث رسمي">AI spokesperson avatar</h4><p data-ar="مشروع فريق: بحث ونمذجة في Blender وربط مع روبوت محادثة">Team project: research, Blender modeling, chatbot</p>
+    <h4 data-ar="متحدث رسمي رقمي">AI spokesperson avatar</h4><p data-ar="عمل جماعي: بحث، ونمذجة في Blender، وربط مع روبوت محادثة">Team project: research, Blender modeling, chatbot</p>
    </div>
   </div>
  </article>
@@ -345,7 +349,7 @@ html:lang(ar) .trio h4{font-size:18px}
 .big{background:#111;border:1px solid var(--pline);padding:clamp(14px,2.4vw,28px);margin:22px 0 0}
 .big svg{width:100%;height:auto}
 .big .cap{color:#e9e3df;font-weight:600;margin:12px 0 0;font-size:15px}
-.scroller{overflow-x:auto;scrollbar-width:thin}
+.scroller{overflow-x:auto;scrollbar-width:thin;direction:ltr}
 .swipe{display:none;color:#cfc8c3;font-size:13.5px;font-weight:600;margin:0 0 8px}
 @media(max-width:760px){.scroller svg{width:820px;max-width:none}.swipe{display:block}}
 .feats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:16px}
@@ -363,15 +367,15 @@ html:lang(ar) .steps b{font-size:18px;font-weight:700}
 </style>
 <section class="band c4" id="ch4"><div class="wrap">
  <div class="intro">
-  <div class="when" data-ar="الفصل الرابع · 2026 – الآن">Chapter four · 2026 – now</div>
+  <div class="when" data-ar="الفصل الرابع · 2026 – حتى الآن">Chapter four · 2026 – now</div>
   <h2 data-ar="بناء أنظمة حقيقية وتأمينها">Building and securing real systems</h2>
   <div class="org" data-ar="أخصائية علوم حاسب · أمن المعلومات والأنظمة والبيانات">Computer Science Specialist · Information security, systems &amp; data</div>
-  <p class="lead" data-ar="هنا اجتمع كل شيء. صمّمت وأطلقت منصة يعتمد عليها العمل، وتتبّعت أعطال الشبكة حتى جذورها، وعزّزت حماية البريد الإلكتروني والصلاحيات في الشركة.">Everything came together here. I designed and launched a platform the business runs on, investigated network failures to their root, and strengthened how the company protects its email and access.</p>
+  <p class="lead" data-ar="هنا اجتمعت الخبرات السابقة كلها: صمّمت منصة يعتمد عليها العمل وأطلقتها، وتتبّعت أعطال الشبكة حتى أسبابها الجذرية، وعزّزت حماية البريد الإلكتروني والصلاحيات في المنشأة.">Everything came together here. I designed and launched a platform the business runs on, investigated network failures to their root, and strengthened how the company protects its email and access.</p>
  </div>
 
- <h3 style="margin-top:34px" data-ar="تطبيقي الثاني: منصة عمليات متكاملة">My second mobile app: a full operations platform</h3>
- <p data-ar="كانت الفرق الميدانية تتبادل صور المواقع في مجموعات محادثة متفرقة، فصار تتبّع أوامر العمل ومراجعتها وإثباتها صعبًا. جمعت المتطلبات، ثم صمّمت وبنيت وأطلقت منصة واحدة تربط الجميع، من العامل في الموقع إلى الإدارة والاستشاريين.">Field teams were sharing site photos across scattered chat groups, so work orders were hard to track, review, and prove. I gathered the requirements, then designed, built, and launched one platform that connects everyone involved, from the worker on site to management and external consultants.</p>
-<figure class="big"><p class="swipe" data-ar="اسحب لاستكشاف الرسم ←">Swipe to explore the diagram →</p><div class="scroller">
+ <h3 style="margin-top:34px" data-ar="تطبيقي الثاني: منصة متكاملة لإدارة العمليات">My second mobile app: a full operations platform</h3>
+ <p data-ar="كانت الفرق الميدانية تتبادل صور المواقع عبر مجموعات محادثة متفرقة، مما صعّب متابعة أوامر العمل ومراجعتها وتوثيقها. فجمعت المتطلبات، ثم صمّمت المنصة وطوّرتها وأطلقتها لتربط جميع الأطراف، من العامل في الموقع إلى الإدارة والاستشاريين.">Field teams were sharing site photos across scattered chat groups, so work orders were hard to track, review, and prove. I gathered the requirements, then designed, built, and launched one platform that connects everyone involved, from the worker on site to management and external consultants.</p>
+<figure class="big"><p class="swipe" data-ar="اسحب لاستعراض الرسم كاملًا">Swipe to explore the diagram →</p><div class="scroller">
   <svg viewBox="0 0 1200 520" role="img" aria-label="Architecture drawing: a field worker mobile app sends photos and documents to a secure cloud database, which powers a management dashboard with analytics, a photo gallery, PDF reports and notifications, and a consultant review portal; contracts and financial data are being added next">
    <defs><marker id="a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#fff"/></marker></defs>
    <g font-family="Instrument Sans,Arial,sans-serif">
@@ -427,24 +431,24 @@ html:lang(ar) .steps b{font-size:18px;font-weight:700}
    <path class="flow" d="M640 300L768 400" stroke="#fff" stroke-width="4" marker-end="url(#a2)"/>
    </g>
   </svg></div>
-  <figcaption class="cap" data-ar="منصة واحدة، وثلاثة أنواع من المستخدمين، وما زالت تكبر: العقود والبيانات المالية هي الخطوة القادمة.">One platform, three types of users, and it keeps growing: contracts and financial data are next.</figcaption>
+  <figcaption class="cap" data-ar="منصة واحدة تخدم ثلاث فئات من المستخدمين، وتتوسع باستمرار: العقود والبيانات المالية هي المرحلة القادمة.">One platform, three types of users, and it keeps growing: contracts and financial data are next.</figcaption>
  </figure>
  <div class="feats">
-  <div><b data-ar="التصوير الميداني">Mobile capture</b><span data-ar="يرفع العاملون الصور والملفات حسب أمر العمل، مع قوائم تحقق للبنود.">Workers upload photos and files by work order, with item checklists.</span></div>
-  <div><b data-ar="التحليلات">Analytics</b><span data-ar="مؤشرات الإنجاز، والتوثيق الناقص، ونشاط المشرفين.">KPIs on completion, missing documentation, and supervisor activity.</span></div>
-  <div><b data-ar="التقارير">Reporting</b><span data-ar="تقارير PDF بعلامة مائية وإشعارات فورية.">Watermarked PDF reports and real-time notifications.</span></div>
-  <div><b data-ar="الأمان">Security</b><span data-ar="صلاحيات حسب الدور، وأمان على مستوى الصفوف، وسجل تدقيق.">Role-based access, row-level security, and an audit log.</span></div>
+  <div><b data-ar="الرفع الميداني">Mobile capture</b><span data-ar="يرفع العاملون الصور والملفات لكل أمر عمل، مع قوائم تحقق للبنود.">Workers upload photos and files by work order, with item checklists.</span></div>
+  <div><b data-ar="التحليلات">Analytics</b><span data-ar="مؤشرات لنسب الإنجاز، والنواقص في التوثيق، ونشاط المشرفين.">KPIs on completion, missing documentation, and supervisor activity.</span></div>
+  <div><b data-ar="التقارير">Reporting</b><span data-ar="تقارير PDF بعلامة مائية، وإشعارات فورية.">Watermarked PDF reports and real-time notifications.</span></div>
+  <div><b data-ar="الأمان">Security</b><span data-ar="صلاحيات حسب الدور، وحماية على مستوى السجلات، وسجل تدقيق.">Role-based access, row-level security, and an audit log.</span></div>
  </div>
 
  <div class="sub">
   <div>
    <h3 data-ar="داخل الشبكة: من العَرَض إلى السبب الجذري">Inside the network: from symptom to root cause</h3>
-   <p data-ar="عندما تتعطل الشبكة، لا أكتفي بإعادة التشغيل. أتتبّع المشكلة حتى مصدرها، وأصلحها بشكل صحيح، وأتأكد أنها لن تتكرر. وخلال ذلك تولّيت إدارة شبكة الشركة.">When the network fails, I don't stop at restarting things. I trace the problem to its source, fix it properly, and make sure it doesn't come back. Along the way, I took over the company's network administration.</p>
+   <p data-ar="عند تعطّل الشبكة لا أكتفي بإعادة التشغيل؛ بل أتتبّع المشكلة حتى مصدرها، وأعالجها معالجة صحيحة، وأتأكد من عدم تكرارها. وفي أثناء ذلك تولّيت إدارة شبكة المنشأة.">When the network fails, I don't stop at restarting things. I trace the problem to its source, fix it properly, and make sure it doesn't come back. Along the way, I took over the company's network administration.</p>
    <div class="steps">
-    <div><b data-ar="الانقطاع">Outages</b><span data-ar="أتتبّع أعطال الاتصال عبر وحدة التحكم بالشبكة والأجهزة المتصلة، وأعزل السبب، وأعيد الخدمة.">Trace connectivity failures through the network controller and connected devices, isolate the cause, and restore service.</span></div>
-    <div><b data-ar="الأجهزة">Devices</b><span data-ar="أكتشف الأجهزة ذات الإعدادات الخاطئة التي تربك الشبكة، وأعيد ضبطها على الاتصال والشبكة المناسبين.">Find misconfigured devices that disrupt the network and reconfigure them onto the right connection and segment.</span></div>
-    <div><b data-ar="التحكم">Control</b><span data-ar="أراجع سياسات الجدار الناري وحجب التطبيقات، وأعدّلها لكل شبكة حسب احتياج العمل.">Review firewall and app-blocking policies, and adjust them for each network segment based on business needs.</span></div>
-    <div><b data-ar="الاستمرارية">Continuity</b><span data-ar="أوثّق إعدادات الشبكة وأبني دليل تسليم، حتى لا تعتمد على شخص واحد.">Document the network setup and build a handover guide, so it never depends on one person.</span></div>
+    <div><b data-ar="الانقطاعات">Outages</b><span data-ar="أتتبّع أعطال الاتصال عبر وحدة التحكم والأجهزة المتصلة، ثم أعزل السبب وأعيد الخدمة.">Trace connectivity failures through the network controller and connected devices, isolate the cause, and restore service.</span></div>
+    <div><b data-ar="الأجهزة">Devices</b><span data-ar="أرصد الأجهزة ذات الإعدادات غير الصحيحة التي تؤثر في الشبكة، وأعيد ضبطها على نوع الاتصال والشبكة المناسبين.">Find misconfigured devices that disrupt the network and reconfigure them onto the right connection and segment.</span></div>
+    <div><b data-ar="التحكم">Control</b><span data-ar="أراجع سياسات الجدار الناري وحظر التطبيقات، وأضبطها لكل شبكة وفق احتياجات العمل.">Review firewall and app-blocking policies, and adjust them for each network segment based on business needs.</span></div>
+    <div><b data-ar="الاستمرارية">Continuity</b><span data-ar="أوثّق إعدادات الشبكة وأعدّ دليلًا للتسليم، حتى لا تعتمد إدارتها على شخص واحد.">Document the network setup and build a handover guide, so it never depends on one person.</span></div>
    </div>
   </div>
   <div class="art panel">
@@ -477,18 +481,18 @@ html:lang(ar) .steps b{font-size:18px;font-weight:700}
      <text x="58" y="207" fill="#111">Document</text>
     </g>
    </svg>
-   <p class="pcap" data-ar="كل مشكلة في الشبكة تمر بنفس المنهجية: إيجاد السبب الحقيقي، وإصلاحه، وتوثيقه.">Every network issue follows the same discipline: find the real cause, fix it, write it down.</p>
+   <p class="pcap" data-ar="منهجية واحدة لكل عطل: تحديد السبب الحقيقي، ثم معالجته، ثم توثيقه.">Every network issue follows the same discipline: find the real cause, fix it, write it down.</p>
   </div>
  </div>
 
  <div class="sub">
   <div>
-   <h3 data-ar="تأمين البريد والصلاحيات">Securing email and access</h3>
-   <p data-ar="كانت رسائل الشركة لا تصل إلى بعض المستلمين الخارجيين. تتبّعت السبب الجذري عبر ترويسات الرسائل وسجلات النطاق، ثم عزّزت الطريقة التي يثبت بها النطاق أن رسائله موثوقة، ووثّقت كل ذلك في تقرير تقني مع التوصيات.">Company emails weren't reaching some external recipients. I traced the root cause through mail headers and domain records, then strengthened how the domain proves its emails are genuine, and documented everything in a technical report with recommendations.</p>
+   <h3 data-ar="تأمين البريد الإلكتروني والصلاحيات">Securing email and access</h3>
+   <p data-ar="كانت رسائل المنشأة لا تصل إلى بعض الجهات الخارجية، فتتبّعت السبب عبر ترويسات الرسائل وسجلات النطاق، ثم عزّزت آليات التحقق التي تُثبت موثوقية رسائل النطاق، ووثّقت ذلك كله في تقرير فني مع التوصيات.">Company emails weren't reaching some external recipients. I traced the root cause through mail headers and domain records, then strengthened how the domain proves its emails are genuine, and documented everything in a technical report with recommendations.</p>
    <div class="steps">
-    <div><b data-ar="البريد">Email</b><span data-ar="طبّقت DMARC ودقّقت SPF وDKIM، فتحوّل DMARC من الفشل إلى النجاح.">Implemented DMARC and audited SPF and DKIM. DMARC went from failing to passing.</span></div>
-    <div><b data-ar="الصلاحيات">Access</b><span data-ar="أجريت مراجعة لصلاحيات المستخدمين، ورصدت الحسابات غير النشطة لتقليل المخاطر.">Conducted a user access review, flagging inactive accounts to reduce risk.</span></div>
-    <div><b data-ar="السياسات">Policy</b><span data-ar="أدير قواعد الجدار الناري وحجب التطبيقات عبر الشبكات.">Manage firewall and app-blocking rules across network segments.</span></div>
+    <div><b data-ar="البريد">Email</b><span data-ar="طبّقت سياسة DMARC، وراجعت إعدادات SPF وDKIM، فانتقلت نتيجة DMARC من الإخفاق إلى النجاح.">Implemented DMARC and audited SPF and DKIM. DMARC went from failing to passing.</span></div>
+    <div><b data-ar="الصلاحيات">Access</b><span data-ar="أجريت مراجعة لصلاحيات المستخدمين، ورصدت الحسابات غير النشطة للحد من المخاطر.">Conducted a user access review, flagging inactive accounts to reduce risk.</span></div>
+    <div><b data-ar="السياسات">Policy</b><span data-ar="أدير قواعد الجدار الناري وحظر التطبيقات على مستوى الشبكات.">Manage firewall and app-blocking rules across network segments.</span></div>
    </div>
   </div>
   <div class="art panel">
@@ -524,7 +528,7 @@ html:lang(ar) .steps b{font-size:18px;font-weight:700}
      <g><circle cx="360" cy="310" r="12" fill="#ffd9cf"/><rect x="380" y="302" width="50" height="7" fill="#bbb"/><rect x="380" y="314" width="36" height="6" fill="#ddd"/><rect x="434" y="299" width="56" height="22" fill="#ff4a1c"/><text x="462" y="314" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">Inactive</text></g>
     </g>
    </svg>
-   <p class="pcap" data-ar="بريد يثبت هويته، وصلاحيات تُراجع باستمرار.">Email that proves who sent it, and access that gets reviewed.</p>
+   <p class="pcap" data-ar="بريد يُثبت هوية مُرسله، وصلاحيات تخضع للمراجعة.">Email that proves who sent it, and access that gets reviewed.</p>
   </div>
  </div>
 </div></section>
@@ -552,12 +556,12 @@ html:lang(ar) .steps b{font-size:18px;font-weight:700}
 <section class="band next" id="next"><div class="wrap">
  <div class="top">
   <div>
-   <span class="chap" data-ar="ما القادم">What comes next</span>
+   <span class="chap" data-ar="الخطوة القادمة">What comes next</span>
    <h2 data-ar="الحوكمة والمخاطر والامتثال">Governance, risk &amp; compliance</h2>
-   <p data-ar="تأمين نظام واحد إصلاح، أما حوكمة الأمن فاستراتيجية. وإلى GRC يقودني مساري: تحويل الأمن إلى سياسات واضحة، ومخاطر مقيسة، وامتثال تستطيع المؤسسة إثباته.">Securing one system is a fix. Governing security is a strategy. GRC is where my path leads: turning security into clear policies, measured risk, and compliance an organization can prove.</p>
+   <p data-ar="تأمين نظام واحد معالجةٌ لمشكلة، أما حوكمة الأمن فاستراتيجية متكاملة. وإلى هذا المجال يتجه مساري: تحويل الأمن إلى سياسات واضحة، ومخاطر مُقاسة، وامتثال تستطيع المنشأة إثباته.">Securing one system is a fix. Governing security is a strategy. GRC is where my path leads: turning security into clear policies, measured risk, and compliance an organization can prove.</p>
   </div>
   <div>
-   <p style="font-weight:700;margin-bottom:6px" data-ar="أطر أبني خبرتي فيها">Frameworks I'm building expertise in</p>
+   <p style="font-weight:700;margin-bottom:6px" data-ar="أطر ومعايير أعمل على التعمق فيها">Frameworks I'm building expertise in</p>
    <ul class="fw"><li>NCA ECC</li><li>ISO/IEC 27001</li><li>NIST CSF 2.0</li></ul>
   </div>
  </div>
@@ -570,7 +574,7 @@ html:lang(ar) .steps b{font-size:18px;font-weight:700}
     <rect x="78" y="88" width="40" height="5" fill="#ff4a1c"/>
     <circle cx="164" cy="146" r="22" fill="#ff4a1c" stroke="#111" stroke-width="3"/><path d="M154 146l7 7 13-15" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
    </svg>
-   <h4 data-ar="الحوكمة">Governance</h4><p data-ar="سياسات ومعايير ومسؤوليات واضحة">Policies, standards, and clear ownership</p>
+   <h4 data-ar="الحوكمة">Governance</h4><p data-ar="سياسات ومعايير ومسؤوليات محددة">Policies, standards, and clear ownership</p>
   </div>
   <div>
    <svg viewBox="0 0 240 180" role="img" aria-label="A five by five risk heatmap of likelihood and impact">
@@ -578,7 +582,7 @@ html:lang(ar) .steps b{font-size:18px;font-weight:700}
     <text x="120" y="176" text-anchor="middle" font-family="Instrument Sans,Arial,sans-serif" font-size="11" font-weight="700" fill="#cfc8c3">LIKELIHOOD</text>
     <text x="40" y="84" text-anchor="middle" font-family="Instrument Sans,Arial,sans-serif" font-size="11" font-weight="700" fill="#cfc8c3" transform="rotate(-90 40 84)">IMPACT</text>
    </svg>
-   <h4 data-ar="المخاطر">Risk</h4><p data-ar="تحديد وتقييم وترتيب الأولويات">Identify, assess, and prioritize</p>
+   <h4 data-ar="المخاطر">Risk</h4><p data-ar="تحديد المخاطر وتقييمها وترتيب أولوياتها">Identify, assess, and prioritize</p>
   </div>
   <div>
    <svg viewBox="0 0 240 180" role="img" aria-label="A compliance checklist with a progress bar">
@@ -594,17 +598,17 @@ html:lang(ar) .steps b{font-size:18px;font-weight:700}
   </div>
  </div>
  <div class="road">
-  <div><b data-ar="تعلّم">Learn</b><span data-ar="التعمق في الضوابط الأساسية للأمن السيبراني (NCA ECC)، وISO/IEC 27001، وNIST CSF.">Deepen my knowledge of the NCA Essential Cybersecurity Controls, ISO/IEC 27001, and NIST CSF.</span></div>
-  <div><b data-ar="طبّق">Apply</b><span data-ar="تنفيذ تقييم فجوات امتثال عملي وبناء سجل مخاطر، يُعرض في لوحة Power BI.">Run a hands-on compliance gap assessment and build a risk register, presented in a Power BI dashboard.</span></div>
-  <div><b data-ar="انمُ">Grow</b><span data-ar="الانضمام إلى فريق GRC أو أمن معلومات، والحصول على شهادة أمنية معترف بها.">Join a GRC or information security team, and earn a recognized security certification.</span></div>
+  <div><b data-ar="التعلّم">Learn</b><span data-ar="التعمق في الضوابط الأساسية للأمن السيبراني (ECC) الصادرة عن الهيئة الوطنية للأمن السيبراني، وفي ISO/IEC 27001 وNIST CSF.">Deepen my knowledge of the NCA Essential Cybersecurity Controls, ISO/IEC 27001, and NIST CSF.</span></div>
+  <div><b data-ar="التطبيق">Apply</b><span data-ar="تنفيذ تقييم عملي لفجوات الامتثال، وإعداد سجل للمخاطر، وعرض النتائج في لوحة Power BI.">Run a hands-on compliance gap assessment and build a risk register, presented in a Power BI dashboard.</span></div>
+  <div><b data-ar="النمو">Grow</b><span data-ar="الانضمام إلى فريق متخصص في GRC أو أمن المعلومات، والحصول على شهادة مهنية معتمدة في الأمن.">Join a GRC or information security team, and earn a recognized security certification.</span></div>
  </div>
  <div class="bring">
   <h4 data-ar="ما أقدّمه اليوم لفريق GRC">What I already bring to a GRC team</h4>
   <ul>
-   <li data-ar="حوكمة الصلاحيات: مراجعة صلاحيات المستخدمين والتحكم بها">Access governance: user access reviews and permission control</li>
+   <li data-ar="حوكمة الصلاحيات: مراجعة صلاحيات المستخدمين وضبطها">Access governance: user access reviews and permission control</li>
    <li data-ar="ضوابط أمنية مطبّقة: DMARC وSPF وDKIM وسياسات الجدار الناري">Security controls in practice: DMARC, SPF, DKIM, firewall policies</li>
-   <li data-ar="التوثيق: تقارير تقنية ودليل تسليم كامل للشبكة">Documentation: technical reports and a full network handover</li>
-   <li data-ar="التقارير: مؤشرات ولوحات تجعل المخاطر مرئية">Reporting: KPIs and dashboards that make risk visible</li>
+   <li data-ar="التوثيق: تقارير فنية ودليل متكامل لتسليم الشبكة">Documentation: technical reports and a full network handover</li>
+   <li data-ar="التقارير: مؤشرات ولوحات معلومات تجعل المخاطر واضحة">Reporting: KPIs and dashboards that make risk visible</li>
   </ul>
  </div>
 </div></section>
@@ -624,8 +628,8 @@ html:lang(ar) .sk h4{font-size:20px}
 @media(max-width:520px){.sk,.certs{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band" id="skills"><div class="wrap">
- <span class="chap" data-ar="الأدوات">Toolkit</span>
- <h2 data-ar="المهارات خلف القصة">Skills behind the story</h2>
+ <span class="chap" data-ar="الأدوات والمهارات">Toolkit</span>
+ <h2 data-ar="المهارات التي تقف خلف هذه القصة">Skills behind the story</h2>
  <div class="sk" id="sk"></div>
  <h2 style="margin-top:56px" data-ar="التعليم والشهادات">Education &amp; certifications</h2>
  <ul class="certs" id="certs"></ul>
@@ -646,10 +650,10 @@ footer{font-size:14px;color:var(--mute);text-align:center;padding:18px 16px}
 <section class="band contact" id="contact"><div class="wrap">
  <div>
   <h2 data-ar="لنكتب الفصل القادم <em>معًا.</em>">Let's write the next chapter <em>together.</em></h2>
-  <p style="margin-top:14px;opacity:.85" data-ar="منفتحة على فرص في أمن المعلومات، والحوكمة والمخاطر والامتثال، والبيانات.">Open to roles in information security, GRC, and data.</p>
+  <p style="margin-top:14px;opacity:.85" data-ar="أتطلع إلى فرص في أمن المعلومات، والحوكمة والمخاطر والامتثال، وتحليل البيانات.">Open to roles in information security, GRC, and data.</p>
   <p class="mail">NoraAlshebel3@gmail.com</p>
  </div>
- <div class="btns"><a class="btn main" href="https://www.linkedin.com/in/norah-alshebel-2025norah2002" data-ar="تواصل عبر LinkedIn">Connect on LinkedIn</a><a class="btn" href="mailto:NoraAlshebel3@gmail.com" data-ar="راسلني بالبريد">Email me</a></div>
+ <div class="btns"><a class="btn main" href="https://www.linkedin.com/in/norah-alshebel-2025norah2002" data-ar="تواصل عبر LinkedIn">Connect on LinkedIn</a><a class="btn" href="mailto:NoraAlshebel3@gmail.com" data-ar="مراسلة عبر البريد">Email me</a></div>
 </div></section>
 <footer data-ar="© 2026 نورة الشبل">© 2026 Norah AlShebel</footer>
 
@@ -657,12 +661,12 @@ footer{font-size:14px;color:var(--mute);text-align:center;padding:18px 16px}
 {
 const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
 const sk=[
- ['Information security','Email security (SPF, DKIM, DMARC), access reviews, firewall policies, threat detection research',1,'أمن المعلومات','أمن البريد (SPF وDKIM وDMARC)، ومراجعة الصلاحيات، وسياسات الجدار الناري، وبحث اكتشاف التهديدات'],
- ['Data analysis','Power BI, Tableau, Excel, SQL, KPIs, data visualization',1,'تحليل البيانات','Power BI وTableau وExcel وSQL، ومؤشرات الأداء، وتصوير البيانات'],
- ['GRC foundations','Access governance, security documentation, risk-focused reporting',1,'أساسيات GRC','حوكمة الصلاحيات، والتوثيق الأمني، والتقارير المبنية على المخاطر'],
- ['Building systems','Requirements gathering, UML, Agile, PostgreSQL, UI/UX, Figma',0,'بناء الأنظمة','جمع المتطلبات وUML وAgile وPostgreSQL وتصميم الواجهات وFigma'],
- ['Programming & AI','Python, Java, Swift, Android Studio, YOLO, OpenCV, deep learning',0,'البرمجة والذكاء الاصطناعي','Python وJava وSwift وAndroid Studio وYOLO وOpenCV والتعلم العميق'],
- ['Networks & business systems','Networking & DNS, UniFi, VLANs, ERP systems (Odoo, SAP)',0,'الشبكات وأنظمة الأعمال','الشبكات وDNS وUniFi وVLANs، وأنظمة ERP (Odoo وSAP)']
+ ['Information security','Email security (SPF, DKIM, DMARC), access reviews, firewall policies, threat detection research',1,'أمن المعلومات','أمن البريد الإلكتروني (SPF وDKIM وDMARC)، ومراجعة الصلاحيات، وسياسات الجدار الناري، وأبحاث اكتشاف التهديدات'],
+ ['Data analysis','Power BI, Tableau, Excel, SQL, KPIs, data visualization',1,'تحليل البيانات','Power BI وTableau وExcel وSQL، ومؤشرات الأداء، وتمثيل البيانات بصريًا'],
+ ['GRC foundations','Access governance, security documentation, risk-focused reporting',1,'أساسيات GRC','حوكمة الصلاحيات، والتوثيق الأمني، وإعداد التقارير المرتكزة على المخاطر'],
+ ['Building systems','Requirements gathering, UML, Agile, PostgreSQL, UI/UX, Figma',0,'بناء الأنظمة','جمع المتطلبات، وUML، ومنهجية Agile، وPostgreSQL، وتصميم الواجهات وتجربة المستخدم، وFigma'],
+ ['Programming & AI','Python, Java, Swift, Android Studio, YOLO, OpenCV, deep learning',0,'البرمجة والذكاء الاصطناعي','Python وJava وSwift وAndroid Studio، وYOLO وOpenCV، والتعلم العميق'],
+ ['Networks & business systems','Networking & DNS, UniFi, VLANs, ERP systems (Odoo, SAP)',0,'الشبكات وأنظمة الأعمال','الشبكات وDNS، وUniFi، والشبكات الافتراضية (VLANs)، وأنظمة تخطيط الموارد ERP (Odoo وSAP)']
 ];
 const certs=[
  ['Bachelor of Science in Computer Science','Taibah University · 2021 – 2025','بكالوريوس علوم الحاسب','جامعة طيبة · 2021 – 2025'],
