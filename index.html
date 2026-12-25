@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Norah AlShebel | Portfolio</title>
+<meta name="description" content="Norah AlShebel: Information Security, GRC, and Data. Portfolio of real projects.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Norah AlShebel | Information Security · GRC · Data">
+<meta property="og:description" content="From data, to building systems, to securing them. Explore my projects and story.">
+<meta property="og:url" content="https://norahalshebel.github.io/">
+<meta property="og:image" content="https://norahalshebel.github.io/preview.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Condensed:wght@700;800&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#120d0b);--ink:light-dark(#111111,#f3efec);--mute:light-dark(#57534f,#b3aca7);--red:#ff4a1c;--soft:light-dark(#f3f1ef,#1f1815);--pale:light-dark(#ffe3da,#3a1d14);--line:light-dark(#111,#f3efec)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:70px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Instrument Sans",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:"Sofia Sans Condensed","Arial Narrow",Arial,sans-serif;font-weight:800;line-height:1.02;margin:0}
+h2{font-size:clamp(38px,5.4vw,60px);margin-bottom:12px}
+h3{font-size:clamp(24px,2.6vw,30px);margin-bottom:10px}
+h4{font-size:24px;margin-bottom:8px}
+p{margin:0 0 12px;max-width:66ch}
+a{color:inherit}
+img,video,svg{max-width:100%;display:block}
+.band{padding-block:clamp(44px,6vw,90px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.lead{color:var(--mute);font-size:18px}
+.chap{display:inline-block;font-weight:700;font-size:14px;padding:4px 12px;background:var(--ink);color:var(--bg);margin-bottom:16px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border:2px solid currentColor;text-decoration:none;font-weight:700}
+a:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0;padding:0;list-style:none}
+.tags li{border:2px solid var(--line);padding:2px 10px;font-size:14px;font-weight:600}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--line)}
+nav .in{display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px)}
+nav b{font-family:"Sofia Sans Condensed",Arial,sans-serif;font-size:22px;font-weight:800;margin-inline-end:auto;white-space:nowrap}
+nav .links{display:flex;gap:20px;overflow-x:auto;font-weight:600;font-size:15px}
+nav .links a{text-decoration:none;white-space:nowrap;padding:10px 0}
+nav .links a:hover{color:var(--red)}
+@media(max-width:620px){nav b{display:none}}
+</style>
+<nav><div class="in"><b>NORAH ALSHEBEL</b><div class="links"><a href="#path">My path</a><a href="#story">Story</a><a href="#next">GRC</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></div></nav>
+
+<style>
+.hero{padding-bottom:0}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,4vw,56px);align-items:end}
+.hero h1{font-size:clamp(64px,10vw,134px);line-height:.86;letter-spacing:-.01em}
+.hero .role{font-size:clamp(19px,2.2vw,24px);font-weight:700;margin:18px 0 10px}
+.hero .hook{font-family:"Sofia Sans Condensed",Arial,sans-serif;font-weight:800;font-size:clamp(26px,3vw,36px);line-height:1.08;margin:0 0 14px;max-width:20ch}
+.hero .hook em{font-style:normal;color:var(--red)}
+.hero .btns{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 clamp(28px,5vw,64px)}
+.hero .btn.main{background:var(--red);border-color:var(--red);color:#fff}
+.slab{background:var(--red);padding:clamp(16px,2.4vw,28px);margin:0 calc(-1*max(5vw,16px)) 0 0;color:#fff}
+.slab figcaption{font-weight:600;margin-top:10px;font-size:15px}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.slab{margin-left:calc(-1*max(5vw,16px))}}
+</style>
+<header class="band hero"><div class="wrap">
+ <div>
+  <h1>Norah<br>AlShebel</h1>
+  <p class="role">Information Security · GRC · Data Analysis</p>
+  <p class="hook">I turn messy problems into <em>secure, working systems.</em></p>
+  <p class="lead">I read problems through data, solve them by building systems, and protect what I build. Every role I've held added one more of those layers.</p>
+  <div class="btns"><a class="btn main" href="#story">Read my story</a><a class="btn" href="https://www.linkedin.com/in/norah-alshebel-2025norah2002">LinkedIn</a></div>
+ </div>
+ <figure class="slab" style="margin-top:0;margin-bottom:0">
+  <svg viewBox="0 0 640 380" role="img" aria-label="Drawing of three layers: a data dashboard, a mobile app, and a shield protecting them">
+   <rect x="40" y="40" width="300" height="200" fill="#fff" stroke="#111" stroke-width="3"/>
+   <rect x="40" y="40" width="300" height="22" fill="#111"/>
+   <circle cx="56" cy="51" r="4" fill="#ff4a1c"/><circle cx="70" cy="51" r="4" fill="#fff"/>
+   <rect x="58" y="78" width="80" height="44" fill="#ffd9cf"/><rect x="150" y="78" width="80" height="44" fill="#ffd9cf"/><rect x="242" y="78" width="80" height="44" fill="#ffd9cf"/>
+   <text x="70" y="108" font-size="20" font-weight="800" fill="#111">KPI</text>
+   <rect x="64" y="186" width="22" height="38" fill="#111"/><rect x="96" y="164" width="22" height="60" fill="#111"/><rect x="128" y="146" width="22" height="78" fill="#ff4a1c"/><rect x="160" y="172" width="22" height="52" fill="#111"/><rect x="192" y="156" width="22" height="68" fill="#111"/>
+   <path d="M236 210l24-22 20 12 34-38" fill="none" stroke="#ff4a1c" stroke-width="4"/>
+   <text x="40" y="268" font-size="18" font-weight="700" fill="#fff">Data: see the problem</text>
+   <rect x="300" y="110" width="128" height="224" rx="18" fill="#111" stroke="#fff" stroke-width="3"/>
+   <rect x="312" y="132" width="104" height="176" fill="#fff"/>
+   <rect x="322" y="144" width="84" height="52" fill="#ffd9cf"/><circle cx="342" cy="164" r="8" fill="#fff"/><path d="M326 194l20-18 14 11 12-9 30 16z" fill="#ff4a1c"/>
+   <rect x="322" y="206" width="84" height="8" fill="#bbb"/><rect x="322" y="220" width="60" height="8" fill="#ddd"/><rect x="322" y="236" width="70" height="8" fill="#ddd"/>
+   <rect x="322" y="274" width="84" height="24" fill="#111"/><text x="364" y="291" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">Upload</text>
+   <text x="364" y="358" text-anchor="middle" font-size="18" font-weight="700" fill="#fff">Build: solve it</text>
+   <path d="M476 92h120v86c0 60-60 92-60 92s-60-32-60-92z" fill="#111" stroke="#fff" stroke-width="3"/>
+   <path d="M492 106h88v72c0 46-44 72-44 72s-44-26-44-72z" fill="#ff4a1c"/>
+   <rect x="518" y="160" width="36" height="30" fill="#fff"/><path d="M524 160v-12a12 12 0 0 1 24 0v12" fill="none" stroke="#fff" stroke-width="6"/><circle cx="536" cy="174" r="4" fill="#111"/>
+   <text x="536" y="300" text-anchor="middle" font-size="18" font-weight="700" fill="#fff">Secure: protect it</text>
+  </svg>
+  <figcaption>Three layers I bring to every problem: data, systems, and security.</figcaption>
+ </figure>
+</div></header>
+
+<style>
+.stats{background:var(--ink);color:var(--bg)}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(16px,3vw,40px)}
+.stat b{display:block;font-family:"Sofia Sans Condensed",Arial,sans-serif;font-size:clamp(40px,5vw,62px);line-height:1;color:var(--red)}
+.stat span{font-weight:600;font-size:15.5px}
+@media(max-width:760px){.stats .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="band stats" style="padding-block:clamp(28px,4vw,48px)"><div class="wrap">
+ <div class="stat"><b>Live</b><span>A platform I built and launched, in daily use</span></div>
+ <div class="stat"><b>2</b><span>Mobile apps built: one for health, one for field operations</span></div>
+ <div class="stat"><b>100+</b><span>People I trained in a hands-on Power BI workshop</span></div>
+ <div class="stat"><b>8</b><span>Certifications from Microsoft, Cisco, IBM, and Tuwaiq</span></div>
+</div></section>
+
+<style>
+.pathgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:20px}
+.pathgrid div{border-top:4px solid var(--line);padding-top:12px}
+.pathgrid div.nx{border-color:var(--red)}
+.pathgrid div.nx b{color:var(--red)}
+.pathgrid b{display:block;font-family:"Sofia Sans Condensed",Arial,sans-serif;font-size:24px}
+.pathgrid span{color:var(--mute);font-size:15.5px}
+.pathsvg{display:block;width:100%;height:auto;margin-top:14px}
+@media(max-width:860px){.pathgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.pathsvg{display:none}}
+@media(max-width:480px){.pathgrid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="path"><div class="wrap">
+ <span class="chap">How it all connects</span>
+ <h2>One path, four skills that build on each other</h2>
+ <p class="lead">Each step gave me what I needed for the next. That's why I can analyze a problem, build the fix, secure it, and now, govern it.</p>
+ <svg class="pathsvg" viewBox="0 0 1200 130" role="img" aria-label="Path from data, to building systems, to securing them, to governance, risk and compliance next">
+  <path d="M60 64H870" stroke="var(--ink)" stroke-width="5"/>
+  <path d="M870 64H1140" stroke="var(--red)" stroke-width="5" stroke-dasharray="14 10"/>
+  <g font-family="Sofia Sans Condensed,Arial Narrow,Arial,sans-serif" font-weight="800" text-anchor="middle">
+   <circle cx="150" cy="64" r="46" fill="var(--bg)" stroke="var(--ink)" stroke-width="5"/><text x="150" y="73" fill="var(--ink)" font-size="26">DATA</text>
+   <circle cx="450" cy="64" r="46" fill="var(--bg)" stroke="var(--ink)" stroke-width="5"/><text x="450" y="72" fill="var(--ink)" font-size="24">BUILD</text>
+   <circle cx="750" cy="64" r="46" fill="var(--ink)"/><text x="750" y="71" fill="var(--bg)" font-size="21">SECURE</text>
+   <circle cx="1050" cy="64" r="46" fill="var(--red)"/><text x="1050" y="73" fill="#fff" font-size="26">GRC</text>
+  </g>
+ </svg>
+ <div class="pathgrid">
+  <div><b>See the problem</b><span>Data analysis, Power BI, SQL, Tableau. Finding what the numbers are really saying.</span></div>
+  <div><b>Build the solution</b><span>Requirements, UI/UX, databases, AI. Turning real needs into systems people use.</span></div>
+  <div><b>Protect it</b><span>Email security, access control, networks. Keeping systems and data safe.</span></div>
+  <div class="nx"><b>Govern it: next</b><span>Governance, risk &amp; compliance. Making security measurable, managed, and compliant.</span></div>
+ </div>
+</div></section>
+
+<style>
+.story{background:var(--soft)}
+.ch{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(22px,4vw,56px);padding-block:clamp(32px,4vw,52px);border-top:3px solid var(--line)}
+.ch.first{border-top:0;padding-top:12px}
+.when{font-weight:700;color:var(--red);margin-bottom:4px}
+.org{font-weight:600;margin-bottom:12px}
+.art{background:var(--bg);padding:clamp(12px,2vw,20px);align-self:start}
+.art svg{width:100%;height:auto}
+.art .cap{font-size:14.5px;color:var(--mute);margin:10px 0 0}
+.grad{display:inline-block;background:var(--red);color:#fff;font-weight:700;font-size:14px;padding:4px 12px;margin-bottom:12px}
+.vid{background:var(--red);padding:clamp(10px,1.6vw,18px);align-self:start}
+.vid video{width:100%;aspect-ratio:16/9;background:#000}
+.vid p{color:#fff;font-weight:600;font-size:14.5px;margin:10px 0 0}
+.thumbs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:10px}
+.thumbs img{width:100%;aspect-ratio:16/9;object-fit:cover;border:2px solid #fff}
+.pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+.pair .art{padding:14px}
+.link{font-weight:700;color:var(--red);text-decoration:none}
+@media(max-width:860px){.ch{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.pair{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band story" id="story"><div class="wrap">
+ <span class="chap">The story</span>
+ <h2>From numbers to secure systems</h2>
+ <p class="lead" style="margin-bottom:28px">Four chapters, each one adding a new layer to the last.</p>
+
+ <article class="ch first">
+  <div>
+   <div class="when">Chapter one · 2024</div>
+   <h3>Learning to see the problem</h3>
+   <div class="org">Intern · Madinah Municipality</div>
+   <p>My first real data. I analyzed institutional data in Excel and turned it into Power BI dashboards that made the insights easy to act on.</p>
+   <p>I also did UX research and designed front-end interfaces in Figma with the developers. That's where I learned that a good solution starts with the people who use it.</p>
+   <ul class="tags"><li>Excel</li><li>Power BI</li><li>UX research</li><li>Figma</li></ul>
+  </div>
+  <div class="art">
+   <svg viewBox="0 0 520 260" role="img" aria-label="Drawing of a spreadsheet turning into a dashboard">
+    <rect x="20" y="40" width="190" height="180" fill="var(--soft)" stroke="var(--ink)" stroke-width="3"/>
+    <g stroke="var(--mute)" stroke-width="1.5"><path d="M20 76H210M20 112H210M20 148H210M20 184H210M84 40V220M148 40V220"/></g>
+    <rect x="20" y="40" width="190" height="36" fill="var(--ink)"/>
+    <path d="M226 130H284" stroke="var(--red)" stroke-width="5"/><path d="M276 116l18 14-18 14z" fill="var(--red)"/>
+    <rect x="306" y="40" width="194" height="180" fill="var(--bg)" stroke="var(--ink)" stroke-width="3"/>
+    <rect x="322" y="58" width="74" height="40" fill="var(--pale)"/><rect x="408" y="58" width="76" height="40" fill="var(--pale)"/>
+    <rect x="326" y="170" width="20" height="34" fill="var(--ink)"/><rect x="354" y="148" width="20" height="56" fill="var(--ink)"/><rect x="382" y="124" width="20" height="80" fill="var(--red)"/><rect x="410" y="156" width="20" height="48" fill="var(--ink)"/>
+    <circle cx="466" cy="164" r="24" fill="var(--red)"/><path d="M466 164V140a24 24 0 0 1 22 32z" fill="var(--ink)"/>
+   </svg>
+   <p class="cap">Raw data in, clear decisions out.</p>
+  </div>
+ </article>
+
+ <article class="ch">
+  <div>
+   <div class="when">Chapter two · 2025</div>
+   <span class="grad">Graduation project · Taibah University</span>
+   <h3>BASSER: my first mobile app, built for health</h3>
+   <p>For my graduation project, we built a <b>mobile health app</b> that helps parents notice early signs of autism. A parent uploads a short video of their child, and a <b>YOLOv11 deep learning model</b> looks for repetitive movements such as rocking, hand flapping, and head shaking, then returns a likelihood score with guidance.</p>
+   <p>It was my first time taking an idea all the way to a working mobile product. It wouldn't be the last: in <a class="link" href="#ch4">chapter four</a>, I build a second mobile app, this time for real field operations.</p>
+   <ul class="tags"><li>Mobile app</li><li>Digital health</li><li>Python</li><li>YOLOv11</li><li>Computer vision</li><li>Deep learning</li></ul>
+  </div>
+  <div class="vid">
+   <video controls preload="none" poster="basser-poster.jpg" playsinline><source src="basser-demo.mp4" type="video/mp4"></video>
+   <p>Watch the demo: sign up, upload a clip, get the result.</p>
+   <div class="thumbs"><img src="basser-34.jpg" alt="BASSER sign-up screen with input validation" loading="lazy"><img src="basser-64.jpg" alt="BASSER uploading a video clip" loading="lazy"><img src="basser-104.jpg" alt="BASSER analysis result with likelihood score" loading="lazy"></div>
+  </div>
+ </article>
+
+ <article class="ch">
+  <div>
+   <div class="when">Chapter three · 2025 – 2026</div>
+   <h3>Going deeper: research, data, and teamwork</h3>
+   <div class="org">Computer Engineer · King Abdulaziz City for Science and Technology (KACST)</div>
+   <p>At KACST, I stepped into <b>cybersecurity</b> for the first time, contributing to threat detection research from literature review to dataset testing.</p>
+   <p>I designed Power BI dashboards to track KPIs on enterprise data, and then taught others: I ran a hands-on Power BI workshop for <b>100+ participants</b>.</p>
+   <p>I was also part of the team developing a <b>3D digital avatar designed as an official AI spokesperson</b>, contributing from research and planning to modeling in Blender and initial chatbot integration.</p>
+   <ul class="tags"><li>Threat detection research</li><li>Power BI</li><li>KPIs</li><li>Training</li><li>Teamwork</li><li>Blender</li></ul>
+  </div>
+  <div class="pair">
+   <div class="art">
+    <svg viewBox="0 0 260 210" role="img" aria-label="Drawing of a magnifier over network traffic, representing threat detection research">
+     <rect x="14" y="20" width="232" height="130" fill="var(--soft)" stroke="var(--ink)" stroke-width="3"/>
+     <path d="M24 110l26-30 22 18 24-40 22 30 20-12 24 50 22-34 22 14 30-20" fill="none" stroke="var(--ink)" stroke-width="3"/>
+     <circle cx="150" cy="96" r="7" fill="var(--red)"/>
+     <circle cx="150" cy="96" r="38" fill="none" stroke="var(--red)" stroke-width="6"/>
+     <path d="M178 124l40 40" stroke="var(--ink)" stroke-width="10" stroke-linecap="round"/>
+    </svg>
+    <p class="cap">Threat detection research</p>
+   </div>
+   <div class="art">
+    <svg viewBox="0 0 260 210" role="img" aria-label="Drawing of a workshop presentation to a group">
+     <rect x="40" y="16" width="180" height="104" fill="var(--bg)" stroke="var(--ink)" stroke-width="3"/>
+     <rect x="58" y="80" width="18" height="26" fill="var(--ink)"/><rect x="84" y="64" width="18" height="42" fill="var(--ink)"/><rect x="110" y="50" width="18" height="56" fill="var(--red)"/><rect x="136" y="70" width="18" height="36" fill="var(--ink)"/>
+     <g fill="var(--ink)"><circle cx="40" cy="162" r="12"/><circle cx="80" cy="162" r="12"/><circle cx="120" cy="162" r="12"/><circle cx="160" cy="162" r="12"/><circle cx="200" cy="162" r="12" fill="var(--red)"/>
+     <path d="M24 200c0-18 32-18 32 0M64 200c0-18 32-18 32 0M104 200c0-18 32-18 32 0M144 200c0-18 32-18 32 0M184 200c0-18 32-18 32 0"/></g>
+    </svg>
+    <p class="cap">Power BI workshop, 100+ people</p>
+   </div>
+   <div class="art" style="grid-column:1/-1">
+    <svg viewBox="0 0 520 170" role="img" aria-label="Drawing of an AI avatar with a chat bubble">
+     <path d="M110 168c0-36 22-54 52-54s52 18 52 54z" fill="var(--ink)"/>
+     <rect x="150" y="98" width="24" height="22" fill="var(--red)"/>
+     <ellipse cx="162" cy="66" rx="38" ry="44" fill="var(--red)" stroke="var(--ink)" stroke-width="3"/>
+     <path d="M128 60c6-28 62-28 68 0" fill="var(--ink)"/>
+     <circle cx="149" cy="72" r="4.5" fill="var(--ink)"/><circle cx="175" cy="72" r="4.5" fill="var(--ink)"/>
+     <path d="M150 88q12 9 24 0" fill="none" stroke="var(--ink)" stroke-width="3" stroke-linecap="round"/>
+     <path d="M240 22h200v76h-130l-26 22v-22h-44z" fill="var(--bg)" stroke="var(--ink)" stroke-width="3"/>
+     <rect x="258" y="42" width="150" height="9" fill="var(--ink)"/><rect x="258" y="58" width="116" height="9" fill="var(--mute)"/><rect x="258" y="74" width="84" height="9" fill="var(--red)"/>
+    </svg>
+    <p class="cap">AI spokesperson avatar, built as a team</p>
+   </div>
+  </div>
+ </article>
+</div></section>
+
+<style>
+.c4{background:var(--bg)}
+.c4 .intro{max-width:820px}
+.big{background:var(--ink);padding:clamp(14px,2.4vw,28px);margin-top:22px}
+.big svg{width:100%;height:auto}
+.big .cap{color:#e9e3df;font-weight:600;margin:12px 0 0;font-size:15px}
+.feats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:16px}
+.feats div{background:var(--soft);padding:14px 16px}
+.feats b{display:block;font-family:"Sofia Sans Condensed",Arial,sans-serif;font-size:21px;margin-bottom:2px}
+.feats span{color:var(--mute);font-size:15px}
+.sub{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(22px,4vw,56px);padding-top:clamp(36px,5vw,60px);margin-top:clamp(36px,5vw,60px);border-top:3px solid var(--line);align-items:start}
+.steps{display:grid;gap:10px;margin-top:12px}
+.steps div{display:grid;grid-template-columns:110px minmax(0,1fr);gap:14px;align-items:baseline;padding:12px 14px;background:var(--soft)}
+.steps b{font-family:"Sofia Sans Condensed",Arial,sans-serif;font-size:21px;color:var(--red)}
+.soon{display:inline-block;background:var(--red);color:#fff;font-weight:700;font-size:13px;padding:2px 10px;margin-left:6px}
+@media(max-width:860px){.feats{grid-template-columns:repeat(2,minmax(0,1fr))}.sub{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.feats{grid-template-columns:minmax(0,1fr)}.steps div{grid-template-columns:minmax(0,1fr);gap:2px}}
+</style>
+<section class="band c4" id="ch4"><div class="wrap">
+ <div class="intro">
+  <div class="when">Chapter four · 2026 – now</div>
+  <h2>Building and securing real systems</h2>
+  <div class="org">Computer Science Specialist · Information security, systems &amp; data</div>
+  <p class="lead">Everything came together here. I designed and launched a platform the business runs on, investigated a network failure to its root, and strengthened how the company protects its email and access.</p>
+ </div>
+
+ <h3 style="margin-top:34px">My second mobile app: a full operations platform</h3>
+ <p>Field teams were sharing site photos across scattered chat groups, so work orders were hard to track, review, and prove. I gathered the requirements, then designed, built, and launched one platform that connects everyone involved, from the worker on site to management and external consultants.</p>
+ <figure class="big" style="margin-inline:0;margin-bottom:0">
+  <svg viewBox="0 0 1200 520" role="img" aria-label="Architecture drawing: a field worker mobile app sends photos and documents to a secure cloud database, which powers a management dashboard with analytics, a photo gallery, PDF reports and notifications, and a consultant review portal; contracts and financial data are being added next">
+   <defs><marker id="a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#fff"/></marker></defs>
+   <g font-family="Instrument Sans,Arial,sans-serif">
+   <!-- phone -->
+   <rect x="40" y="90" width="170" height="320" rx="24" fill="#2a2a2a" stroke="#fff" stroke-width="3"/>
+   <rect x="56" y="120" width="138" height="256" fill="#fff"/>
+   <rect x="68" y="134" width="114" height="18" fill="#111"/><text x="125" y="147" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">WO 2026-1184</text>
+   <rect x="68" y="162" width="54" height="44" fill="#ffd9cf"/><rect x="128" y="162" width="54" height="44" fill="#ffd9cf"/><rect x="68" y="212" width="54" height="44" fill="#ffd9cf"/><rect x="128" y="212" width="54" height="44" fill="#ff4a1c"/>
+   <path d="M72 202l14-12 10 8 10-7 12 11z" fill="#ff4a1c"/><path d="M132 202l14-12 10 8 10-7 12 11z" fill="#ff4a1c"/><path d="M72 252l14-12 10 8 10-7 12 11z" fill="#ff4a1c"/>
+   <text x="155" y="240" text-anchor="middle" font-size="22" font-weight="800" fill="#fff">+</text>
+   <rect x="68" y="266" width="114" height="8" fill="#bbb"/><rect x="68" y="280" width="80" height="8" fill="#ddd"/>
+   <path d="M70 302l8 8 14-14" fill="none" stroke="#ff4a1c" stroke-width="3"/><rect x="98" y="300" width="70" height="8" fill="#ddd"/>
+   <rect x="68" y="336" width="114" height="28" fill="#111"/><text x="125" y="355" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Upload</text>
+   <text x="125" y="444" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">Field workers</text>
+   <text x="125" y="466" text-anchor="middle" font-size="14" fill="#cfc8c3">Mobile app · photos, files, checklists</text>
+   <!-- db -->
+   <ellipse cx="520" cy="190" rx="110" ry="26" fill="#ff4a1c" stroke="#fff" stroke-width="3"/>
+   <path d="M410 190v150c0 14 49 26 110 26s110-12 110-26V190" fill="#ff4a1c" stroke="#fff" stroke-width="3"/>
+   <path d="M410 240c0 14 49 26 110 26s110-12 110-26M410 290c0 14 49 26 110 26s110-12 110-26" fill="none" stroke="#fff" stroke-width="2"/>
+   <path d="M496 222h48v34c0 18-24 30-24 30s-24-12-24-30z" fill="#111"/><path d="M508 252l9 8 15-17" fill="none" stroke="#fff" stroke-width="3"/>
+   <text x="520" y="406" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">Secure cloud database</text>
+   <text x="520" y="428" text-anchor="middle" font-size="14" fill="#cfc8c3">PostgreSQL · role-based access · audit log</text>
+   <!-- dashboard -->
+   <rect x="780" y="30" width="380" height="250" fill="#fff" stroke="#fff" stroke-width="3"/>
+   <rect x="780" y="30" width="380" height="26" fill="#ff4a1c"/><text x="796" y="48" font-size="13" font-weight="700" fill="#fff">Management dashboard</text>
+   <g font-weight="800" fill="#111"><rect x="796" y="70" width="104" height="54" fill="#f3f1ef"/><text x="808" y="94" font-size="12" font-weight="600" fill="#57534f">Completed</text><text x="808" y="116" font-size="20">KPI</text>
+   <rect x="908" y="70" width="104" height="54" fill="#f3f1ef"/><text x="920" y="94" font-size="12" font-weight="600" fill="#57534f">Missing items</text><text x="920" y="116" font-size="20" fill="#ff4a1c">Alerts</text>
+   <rect x="1020" y="70" width="124" height="54" fill="#f3f1ef"/><text x="1032" y="94" font-size="12" font-weight="600" fill="#57534f">Supervisors</text><text x="1032" y="116" font-size="20">Activity</text></g>
+   <rect x="806" y="216" width="18" height="50" fill="#111"/><rect x="832" y="190" width="18" height="76" fill="#111"/><rect x="858" y="170" width="18" height="96" fill="#ff4a1c"/><rect x="884" y="200" width="18" height="66" fill="#111"/><rect x="910" y="182" width="18" height="84" fill="#111"/>
+   <path d="M806 160l30-12 26 6 30-18 30 8" fill="none" stroke="#ff4a1c" stroke-width="3"/>
+   <g><rect x="960" y="140" width="56" height="42" fill="#ffd9cf"/><rect x="1022" y="140" width="56" height="42" fill="#ffd9cf"/><rect x="1084" y="140" width="56" height="42" fill="#ffd9cf"/>
+   <rect x="960" y="190" width="56" height="42" fill="#ffd9cf"/><rect x="1022" y="190" width="56" height="42" fill="#ffd9cf"/>
+   <rect x="1084" y="190" width="56" height="76" fill="#111"/><text x="1112" y="234" text-anchor="middle" font-size="14" font-weight="800" fill="#fff">PDF</text>
+   <path d="M970 176l12-10 8 6 8-6 14 10z M1032 176l12-10 8 6 8-6 14 10z M1094 176l12-10 8 6 8-6 14 10z M970 226l12-10 8 6 8-6 14 10z M1032 226l12-10 8 6 8-6 14 10z" fill="#ff4a1c"/></g>
+   <rect x="960" y="242" width="118" height="24" fill="#f3f1ef"/><text x="972" y="259" font-size="12" font-weight="700" fill="#111">&#9679; New notification</text>
+   <text x="970" y="304" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">Management</text>
+   <text x="970" y="326" text-anchor="middle" font-size="14" fill="#cfc8c3">Analytics · photos · PDF reports · alerts</text>
+   <!-- consultant -->
+   <rect x="780" y="360" width="250" height="120" fill="#fff" stroke="#fff" stroke-width="3"/>
+   <rect x="780" y="360" width="250" height="24" fill="#111"/><text x="796" y="377" font-size="13" font-weight="700" fill="#fff">Consultant portal</text>
+   <rect x="796" y="398" width="140" height="9" fill="#bbb"/><rect x="796" y="414" width="190" height="9" fill="#ddd"/>
+   <path d="M798 446l9 9 16-18" fill="none" stroke="#ff4a1c" stroke-width="4"/><rect x="832" y="440" width="120" height="16" fill="#ffd9cf"/>
+   <text x="905" y="506" text-anchor="middle" font-size="18" font-weight="700" fill="#fff">Consultants · review</text>
+   <!-- next -->
+   <rect x="1050" y="360" width="110" height="120" fill="none" stroke="#ff4a1c" stroke-width="3" stroke-dasharray="10 7"/>
+   <text x="1105" y="410" text-anchor="middle" font-size="15" font-weight="700" fill="#ff4a1c">Contracts</text>
+   <text x="1105" y="430" text-anchor="middle" font-size="15" font-weight="700" fill="#ff4a1c">&amp; financial</text>
+   <text x="1105" y="450" text-anchor="middle" font-size="15" font-weight="700" fill="#ff4a1c">data</text>
+   <text x="1105" y="506" text-anchor="middle" font-size="15" font-weight="700" fill="#ff4a1c">Next</text>
+   <!-- arrows -->
+   <path d="M220 250H400" stroke="#fff" stroke-width="4" marker-end="url(#a2)"/>
+   <path d="M640 220L768 150" stroke="#fff" stroke-width="4" marker-end="url(#a2)"/>
+   <path d="M640 300L768 400" stroke="#fff" stroke-width="4" marker-end="url(#a2)"/>
+   </g>
+  </svg>
+  <figcaption class="cap">One platform, three types of users, and it keeps growing: contracts and financial data are next.</figcaption>
+ </figure>
+ <div class="feats">
+  <div><b>Mobile capture</b><span>Workers upload photos and files by work order, with item checklists.</span></div>
+  <div><b>Analytics</b><span>KPIs on completion, missing documentation, and supervisor activity.</span></div>
+  <div><b>Reporting</b><span>Watermarked PDF reports and real-time notifications.</span></div>
+  <div><b>Security</b><span>Role-based access, row-level security, and an audit log.</span></div>
+ </div>
+
+ <div class="sub">
+  <div>
+   <h3>Inside the network: from symptom to root cause</h3>
+   <p>When the network fails, I don't stop at restarting things. I trace the problem to its source, fix it properly, and make sure it doesn't come back. Along the way, I took over the company's network administration.</p>
+   <div class="steps">
+    <div><b>Outages</b><span>Trace connectivity failures through the network controller and connected devices, isolate the cause, and restore service.</span></div>
+    <div><b>Devices</b><span>Find misconfigured devices that disrupt the network and reconfigure them onto the right connection and segment.</span></div>
+    <div><b>Control</b><span>Review firewall and app-blocking policies, and adjust them for each network segment based on business needs.</span></div>
+    <div><b>Continuity</b><span>Document the network setup and build a handover guide, so it never depends on one person.</span></div>
+   </div>
+  </div>
+  <div class="art" style="background:var(--soft)">
+   <svg viewBox="0 0 560 380" role="img" aria-label="Troubleshooting cycle: detect, diagnose, fix, document, around a magnifier examining connected devices">
+    <g fill="none" stroke="var(--ink)" stroke-width="4">
+     <path d="M206 58A150 150 0 0 1 404 128" marker-end="url(#ar3)"/>
+     <path d="M424 230A150 150 0 0 1 354 322" marker-end="url(#ar3)"/>
+     <path d="M206 322A150 150 0 0 1 136 230" marker-end="url(#ar3)"/>
+     <path d="M136 150A150 150 0 0 1 180 72" marker-end="url(#ar3)"/>
+    </g>
+    <defs><marker id="ar3" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--ink)"/></marker></defs>
+    <g stroke="var(--ink)" stroke-width="3"><path d="M280 192L280 130"/><path d="M280 192L334 161"/><path d="M280 192L334 223"/><path d="M280 192L280 254"/><path d="M280 192L226 223"/><path d="M280 192L226 161"/></g>
+    <circle cx="280" cy="130" r="14" fill="var(--bg)" stroke="var(--ink)" stroke-width="3"/>
+    <circle cx="334" cy="161" r="14" fill="var(--bg)" stroke="var(--ink)" stroke-width="3"/>
+    <circle cx="334" cy="223" r="14" fill="var(--red)" stroke="var(--ink)" stroke-width="3"/>
+    <circle cx="280" cy="254" r="14" fill="var(--bg)" stroke="var(--ink)" stroke-width="3"/>
+    <circle cx="226" cy="223" r="14" fill="var(--bg)" stroke="var(--ink)" stroke-width="3"/>
+    <circle cx="226" cy="161" r="14" fill="var(--bg)" stroke="var(--ink)" stroke-width="3"/>
+    <rect x="260" y="178" width="40" height="28" fill="var(--ink)"/>
+    <circle cx="334" cy="223" r="30" fill="none" stroke="var(--red)" stroke-width="6"/>
+    <path d="M355 244l26 26" stroke="var(--ink)" stroke-width="10" stroke-linecap="round"/>
+    <g font-family="Sofia Sans Condensed,Arial Narrow,Arial,sans-serif" font-weight="800" font-size="26" text-anchor="middle">
+     <rect x="130" y="28" width="120" height="42" fill="var(--ink)"/><text x="190" y="57" fill="var(--bg)">Detect</text>
+     <rect x="400" y="160" width="140" height="42" fill="var(--red)"/><text x="470" y="189" fill="#fff">Diagnose</text>
+     <rect x="220" y="320" width="120" height="42" fill="var(--ink)"/><text x="280" y="349" fill="var(--bg)">Fix</text>
+     <rect x="20" y="170" width="140" height="42" fill="var(--ink)"/><text x="90" y="199" fill="var(--bg)">Document</text>
+    </g>
+   </svg>
+   <p class="cap">Every network issue follows the same discipline: find the real cause, fix it, write it down.</p>
+  </div>
+ </div>
+
+ <div class="sub">
+  <div>
+   <h3>Securing email and access</h3>
+   <p>Company emails weren't reaching some external recipients. I traced the root cause through mail headers and domain records, then strengthened how the domain proves its emails are genuine, and documented everything in a technical report with recommendations.</p>
+   <div class="steps">
+    <div><b>Email</b><span>Implemented DMARC and audited SPF and DKIM. DMARC went from failing to passing.</span></div>
+    <div><b>Access</b><span>Conducted a user access review, flagging inactive accounts to reduce risk.</span></div>
+    <div><b>Policy</b><span>Manage firewall and app-blocking rules across network segments.</span></div>
+   </div>
+  </div>
+  <div class="art" style="background:var(--soft)">
+   <svg viewBox="0 0 520 240" role="img" aria-label="Drawing of an email envelope protected by a shield, with SPF and DKIM checks passing and DMARC moving from fail to pass">
+    <rect x="20" y="58" width="200" height="130" fill="var(--bg)" stroke="var(--ink)" stroke-width="3"/>
+    <path d="M20 58l100 74 100-74" fill="none" stroke="var(--ink)" stroke-width="3"/>
+    <path d="M20 188l74-58M220 188l-74-58" fill="none" stroke="var(--ink)" stroke-width="2"/>
+    <path d="M192 102h64v44c0 30-32 46-32 46s-32-16-32-46z" fill="var(--red)" stroke="var(--ink)" stroke-width="3"/>
+    <path d="M208 142l12 12 22-26" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <g font-weight="700" font-size="20" fill="var(--ink)">
+     <rect x="296" y="50" width="204" height="40" fill="var(--bg)" stroke="var(--ink)" stroke-width="2"/><text x="312" y="77">SPF</text><path d="M460 70l8 8 16-18" fill="none" stroke="var(--red)" stroke-width="4"/>
+     <rect x="296" y="102" width="204" height="40" fill="var(--bg)" stroke="var(--ink)" stroke-width="2"/><text x="312" y="129">DKIM</text><path d="M460 122l8 8 16-18" fill="none" stroke="var(--red)" stroke-width="4"/>
+     <rect x="296" y="154" width="204" height="40" fill="var(--red)" stroke="var(--ink)" stroke-width="2"/><text x="312" y="181" fill="#fff">DMARC</text><text x="486" y="181" text-anchor="end" font-size="15" fill="#fff">fail → pass</text>
+    </g>
+   </svg>
+   <p class="cap">Email authentication, checked and fixed.</p>
+  </div>
+ </div>
+</div></section>
+
+<style>
+.next{background:var(--red);color:#fff}
+.next .chap{background:#111;color:#fff}
+.next h2{font-size:clamp(40px,6vw,72px)}
+.next .top{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(22px,4vw,56px);align-items:end}
+.next p{opacity:.95}
+.fw{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px;padding:0;list-style:none}
+.fw li{background:#111;color:#fff;font-weight:700;padding:6px 12px}
+.road{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:30px}
+.road div{background:rgba(0,0,0,.2);padding:18px}
+.road b{display:block;font-family:"Sofia Sans Condensed",Arial,sans-serif;font-size:26px;margin-bottom:4px}
+.road span{font-size:15.5px}
+.bring{margin-top:30px}
+.bring h4{margin-bottom:10px}
+.bring ul{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.bring li{background:#fff;color:#111;padding:12px 14px;font-weight:600}
+@media(max-width:860px){.next .top,.road{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.bring ul{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band next" id="next"><div class="wrap">
+ <div class="top">
+  <div>
+   <span class="chap">What comes next</span>
+   <h2>Governance, risk &amp; compliance</h2>
+   <p>Securing one system is a fix. Governing security is a strategy. GRC is where my path leads: turning security into clear policies, measured risk, and compliance an organization can prove.</p>
+  </div>
+  <div>
+   <p style="font-weight:700;margin-bottom:6px">Frameworks I'm building expertise in</p>
+   <ul class="fw"><li>NCA ECC</li><li>ISO/IEC 27001</li><li>NIST CSF 2.0</li></ul>
+  </div>
+ </div>
+ <div class="road">
+  <div><b>Learn</b><span>Deepen my knowledge of the NCA Essential Cybersecurity Controls, ISO/IEC 27001, and NIST CSF.</span></div>
+  <div><b>Apply</b><span>Run a hands-on compliance gap assessment and build a risk register, presented in a Power BI dashboard.</span></div>
+  <div><b>Grow</b><span>Join a GRC or information security team, and earn a recognized security certification.</span></div>
+ </div>
+ <div class="bring">
+  <h4>What I already bring to a GRC team</h4>
+  <ul>
+   <li>Access governance: user access reviews and permission control</li>
+   <li>Security controls in practice: DMARC, SPF, DKIM, firewall policies</li>
+   <li>Documentation: technical reports and a full network handover</li>
+   <li>Reporting: KPIs and dashboards that make risk visible</li>
+  </ul>
+ </div>
+</div></section>
+
+<style>
+.sk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,3vw,32px);margin-top:20px}
+.sk div{border-top:3px solid var(--line);padding-top:12px}
+.sk div.hi{border-color:var(--red)}
+.sk h4{margin-bottom:6px}
+.sk p{color:var(--mute);margin:0}
+.certs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 32px;margin-top:20px;padding:0;list-style:none}
+.certs li{border-left:4px solid var(--red);padding:4px 0 4px 14px}
+.certs b{display:block}
+.certs span{color:var(--mute);font-size:15px}
+@media(max-width:860px){.sk{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.sk,.certs{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="skills"><div class="wrap">
+ <span class="chap">Toolkit</span>
+ <h2>Skills behind the story</h2>
+ <div class="sk" id="sk"></div>
+ <h2 style="margin-top:56px">Education &amp; certifications</h2>
+ <ul class="certs" id="certs"></ul>
+</div></section>
+
+<style>
+.contact{background:var(--ink);color:var(--bg)}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:end}
+.contact h2{font-size:clamp(44px,7vw,88px);line-height:.92}
+.contact h2 em{font-style:normal;color:var(--red)}
+.contact .mail{font-size:18px;font-weight:600;margin-top:12px;overflow-wrap:anywhere}
+.contact .btns{display:flex;flex-wrap:wrap;gap:10px}
+.contact .btn.main{background:var(--red);border-color:var(--red);color:#fff}
+footer{font-size:14px;color:var(--mute);text-align:center;padding:18px 16px}
+@media(max-width:760px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band contact" id="contact"><div class="wrap">
+ <div>
+  <h2>Let's write the next chapter <em>together.</em></h2>
+  <p style="margin-top:14px;opacity:.85">Open to roles in information security, GRC, and data.</p>
+  <p class="mail">NoraAlshebel3@gmail.com</p>
+ </div>
+ <div class="btns"><a class="btn main" href="https://www.linkedin.com/in/norah-alshebel-2025norah2002">Connect on LinkedIn</a><a class="btn" href="mailto:NoraAlshebel3@gmail.com">Email me</a></div>
+</div></section>
+<footer>© 2026 Norah AlShebel</footer>
+
+<script>
+{
+const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+const sk=[
+ ['Information security','Email security (SPF, DKIM, DMARC), access reviews, firewall policies, threat detection research',1],
+ ['Data analysis','Power BI, Tableau, Excel, SQL, KPIs, data visualization',1],
+ ['GRC foundations','Access governance, security documentation, risk-focused reporting',1],
+ ['Building systems','Requirements gathering, UML, Agile, PostgreSQL, UI/UX, Figma',0],
+ ['Programming & AI','Python, Java, Swift, Android Studio, YOLO, OpenCV, deep learning',0],
+ ['Networks & business systems','Networking & DNS, UniFi, VLANs, ERP systems (Odoo, SAP)',0]
+];
+document.getElementById('sk').innerHTML=sk.map(s=>`<div class="${s[2]?'hi':''}"><h4>${esc(s[0])}</h4><p>${esc(s[1])}</p></div>`).join('');
+const certs=[
+ ['Bachelor of Science in Computer Science','Taibah University · 2021 – 2025'],
+ ['Power BI Developer & Architect','Microsoft · 2026'],
+ ['Networking & Cybersecurity Foundations','Cisco · 2025 – 2026'],
+ ['Data & IT Fundamentals','IBM · 2025'],
+ ['SQL · Data Analysis with Tableau · UX/UI Design','Tuwaiq Academy · 2023 – 2025']
+];
+document.getElementById('certs').innerHTML=certs.map(c=>`<li><b>${esc(c[0])}</b><span>${esc(c[1])}</span></li>`).join('');
+}
+</script>
+</body>
+</html>
