@@ -534,82 +534,47 @@ html:lang(ar) .steps b{font-size:18px;font-weight:700}
 </div></section>
 
 <style>
-.next{background:var(--red);color:#fff}
+.next{background:var(--red);color:#fff;padding-block:clamp(40px,5vw,72px)}
 .next .chap{background:#111;color:#fff}
-.next h2{font-size:clamp(40px,6vw,72px)}
-.next .top{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(22px,4vw,56px);align-items:end}
-.next p{opacity:.95}
-.fw{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px;padding:0;list-style:none}
-.fw li{background:#111;color:#fff;font-weight:700;padding:6px 12px}
-.next .trio{margin-top:30px;--panel:#111;--pline:#2a2421}
-.road{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:12px}
-.road div{background:rgba(0,0,0,.2);padding:18px}
-.road b{display:block;font-family:"Sofia Sans Condensed","IBM Plex Sans Arabic",Arial,sans-serif;font-size:26px;margin-bottom:4px}
-.road span{font-size:15.5px}
-.bring{margin-top:30px}
-.bring h4{margin-bottom:10px}
-.bring ul{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-.bring li{background:#fff;color:#111;padding:12px 14px;font-weight:600}
-@media(max-width:860px){.next .top,.road{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:560px){.bring ul{grid-template-columns:minmax(0,1fr)}}
+.next .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,4vw,56px);align-items:start}
+.next h2{font-size:clamp(36px,4.6vw,54px)}
+.next p{font-size:17.5px;margin:0}
+.nlists{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.nlists div{background:rgba(0,0,0,.18);padding:18px 20px}
+.nlists h4{font-size:20px;margin-bottom:10px}
+html:lang(ar) .nlists h4{font-size:18px}
+.nlists ul{margin:0;padding:0;list-style:none;display:grid;gap:8px}
+.nlists li{display:flex;gap:10px;align-items:baseline;font-weight:600;font-size:15.5px}
+.nlists li::before{content:"";flex:none;width:8px;height:8px;background:#fff;transform:translateY(-1px)}
+.nlists .now li::before{background:transparent;border:2px solid #fff}
+@media(max-width:860px){.next .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.nlists{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band next" id="next"><div class="wrap">
- <div class="top">
-  <div>
-   <span class="chap" data-ar="الخطوة القادمة">What comes next</span>
-   <h2 data-ar="الحوكمة والمخاطر والامتثال">Governance, risk &amp; compliance</h2>
-   <p data-ar="تأمين نظام واحد معالجةٌ لمشكلة، أما حوكمة الأمن فاستراتيجية متكاملة. وإلى هذا المجال يتجه مساري: تحويل الأمن إلى سياسات واضحة، ومخاطر مُقاسة، وامتثال تستطيع المنشأة إثباته.">Securing one system is a fix. Governing security is a strategy. GRC is where my path leads: turning security into clear policies, measured risk, and compliance an organization can prove.</p>
-  </div>
-  <div>
-   <p style="font-weight:700;margin-bottom:6px" data-ar="أطر ومعايير أعمل على التعمق فيها">Frameworks I'm building expertise in</p>
-   <ul class="fw"><li>NCA ECC</li><li>ISO/IEC 27001</li><li>NIST CSF 2.0</li></ul>
-  </div>
+ <div>
+  <span class="chap" data-ar="الخطوة القادمة">What's next</span>
+  <h2 data-ar="وجهتي القادمة: GRC">Next stop: GRC</h2>
+  <p data-ar="هدفي القادم هو مجال الحوكمة والمخاطر والامتثال، وهو امتداد طبيعي لما أعمل عليه اليوم: مراجعة الصلاحيات، وتطبيق الضوابط الأمنية، وتوثيق الأنظمة بوضوح.">My next goal is Governance, Risk &amp; Compliance. It's a natural continuation of the work I already do: reviewing access, applying security controls, and documenting systems clearly.</p>
  </div>
- <div class="trio">
+ <div class="nlists">
   <div>
-   <svg viewBox="0 0 240 180" role="img" aria-label="A policy document with an approval seal">
-    <path d="M64 12h92l24 24v130H64z" fill="#fff"/><path d="M156 12v24h24" fill="#ddd"/>
-    <rect x="78" y="30" width="60" height="9" fill="#111"/>
-    <g fill="#bbb"><rect x="78" y="52" width="86" height="6"/><rect x="78" y="64" width="78" height="6"/><rect x="78" y="76" width="84" height="6"/><rect x="78" y="96" width="70" height="6"/><rect x="78" y="108" width="80" height="6"/><rect x="78" y="120" width="56" height="6"/></g>
-    <rect x="78" y="88" width="40" height="5" fill="#ff4a1c"/>
-    <circle cx="164" cy="146" r="22" fill="#ff4a1c" stroke="#111" stroke-width="3"/><path d="M154 146l7 7 13-15" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-   </svg>
-   <h4 data-ar="الحوكمة">Governance</h4><p data-ar="سياسات ومعايير ومسؤوليات محددة">Policies, standards, and clear ownership</p>
+   <h4 data-ar="أمارسه في عملي">Already part of my work</h4>
+   <ul>
+    <li data-ar="مراجعة صلاحيات المستخدمين">User access reviews</li>
+    <li data-ar="ضوابط أمن البريد: SPF وDKIM وDMARC">Email security controls (SPF, DKIM, DMARC)</li>
+    <li data-ar="سياسات الجدار الناري">Firewall policies</li>
+    <li data-ar="التقارير الفنية والتوثيق">Technical reports and documentation</li>
+   </ul>
   </div>
-  <div>
-   <svg viewBox="0 0 240 180" role="img" aria-label="A five by five risk heatmap of likelihood and impact">
-    <g id="heat"></g>
-    <text x="120" y="176" text-anchor="middle" font-family="Instrument Sans,Arial,sans-serif" font-size="11" font-weight="700" fill="#cfc8c3">LIKELIHOOD</text>
-    <text x="40" y="84" text-anchor="middle" font-family="Instrument Sans,Arial,sans-serif" font-size="11" font-weight="700" fill="#cfc8c3" transform="rotate(-90 40 84)">IMPACT</text>
-   </svg>
-   <h4 data-ar="المخاطر">Risk</h4><p data-ar="تحديد المخاطر وتقييمها وترتيب أولوياتها">Identify, assess, and prioritize</p>
+  <div class="now">
+   <h4 data-ar="أتعلّمه وأطبّقه حاليًا">Learning and practicing now</h4>
+   <ul>
+    <li data-ar="الضوابط الأساسية للأمن السيبراني (NCA ECC)">NCA Essential Cybersecurity Controls</li>
+    <li>ISO/IEC 27001</li>
+    <li>NIST CSF</li>
+    <li data-ar="مشروع تطبيقي: تقييم فجوات وسجل مخاطر">Practice project: gap assessment and risk register</li>
+   </ul>
   </div>
-  <div>
-   <svg viewBox="0 0 240 180" role="img" aria-label="A compliance checklist with a progress bar">
-    <rect x="44" y="12" width="152" height="156" fill="#fff"/>
-    <rect x="44" y="12" width="152" height="22" fill="#111"/><text x="54" y="27" font-family="Instrument Sans,Arial,sans-serif" font-size="10.5" font-weight="700" fill="#fff">Controls</text>
-    <g><rect x="56" y="46" width="16" height="16" fill="#ff4a1c"/><path d="M59 54l4 4 7-8" fill="none" stroke="#fff" stroke-width="2.5"/><rect x="80" y="51" width="90" height="6" fill="#bbb"/></g>
-    <g><rect x="56" y="70" width="16" height="16" fill="#ff4a1c"/><path d="M59 78l4 4 7-8" fill="none" stroke="#fff" stroke-width="2.5"/><rect x="80" y="75" width="76" height="6" fill="#bbb"/></g>
-    <g><rect x="56" y="94" width="16" height="16" fill="#ff4a1c"/><path d="M59 102l4 4 7-8" fill="none" stroke="#fff" stroke-width="2.5"/><rect x="80" y="99" width="84" height="6" fill="#bbb"/></g>
-    <g><rect x="57" y="119" width="14" height="14" fill="none" stroke="#111" stroke-width="2"/><rect x="80" y="123" width="64" height="6" fill="#ddd"/></g>
-    <rect x="56" y="146" width="128" height="10" fill="#eee"/><rect x="56" y="146" width="96" height="10" fill="#ff4a1c"/>
-   </svg>
-   <h4 data-ar="الامتثال">Compliance</h4><p data-ar="ضوابط مرتبطة بالأطر والمعايير">Controls mapped to frameworks</p>
-  </div>
- </div>
- <div class="road">
-  <div><b data-ar="التعلّم">Learn</b><span data-ar="التعمق في الضوابط الأساسية للأمن السيبراني (ECC) الصادرة عن الهيئة الوطنية للأمن السيبراني، وفي ISO/IEC 27001 وNIST CSF.">Deepen my knowledge of the NCA Essential Cybersecurity Controls, ISO/IEC 27001, and NIST CSF.</span></div>
-  <div><b data-ar="التطبيق">Apply</b><span data-ar="تنفيذ تقييم عملي لفجوات الامتثال، وإعداد سجل للمخاطر، وعرض النتائج في لوحة Power BI.">Run a hands-on compliance gap assessment and build a risk register, presented in a Power BI dashboard.</span></div>
-  <div><b data-ar="النمو">Grow</b><span data-ar="الانضمام إلى فريق متخصص في GRC أو أمن المعلومات، والحصول على شهادة مهنية معتمدة في الأمن.">Join a GRC or information security team, and earn a recognized security certification.</span></div>
- </div>
- <div class="bring">
-  <h4 data-ar="ما أقدّمه اليوم لفريق GRC">What I already bring to a GRC team</h4>
-  <ul>
-   <li data-ar="حوكمة الصلاحيات: مراجعة صلاحيات المستخدمين وضبطها">Access governance: user access reviews and permission control</li>
-   <li data-ar="ضوابط أمنية مطبّقة: DMARC وSPF وDKIM وسياسات الجدار الناري">Security controls in practice: DMARC, SPF, DKIM, firewall policies</li>
-   <li data-ar="التوثيق: تقارير فنية ودليل متكامل لتسليم الشبكة">Documentation: technical reports and a full network handover</li>
-   <li data-ar="التقارير: مؤشرات ولوحات معلومات تجعل المخاطر واضحة">Reporting: KPIs and dashboards that make risk visible</li>
-  </ul>
  </div>
 </div></section>
 
@@ -679,11 +644,7 @@ const render=ar=>{
  document.getElementById('sk').innerHTML=sk.map(s=>`<div class="${s[2]?'hi':''}"><h4>${esc(ar?s[3]:s[0])}</h4><p>${esc(ar?s[4]:s[1])}</p></div>`).join('');
  document.getElementById('certs').innerHTML=certs.map(c=>`<li><b>${esc(ar?c[2]:c[0])}</b><span>${esc(ar?c[3]:c[1])}</span></li>`).join('');
 };
-// heatmap
-const heat=document.getElementById('heat'),cols=['#f3f1ef','#ffe3da','#ffbfae','#ff8a6a','#ff4a1c'];
-let h='';for(let r=0;r<5;r++)for(let c=0;c<5;c++){const lv=Math.min(4,Math.round((c+(4-r))/2));h+=`<rect x="${58+c*30}" y="${10+r*30}" width="28" height="28" fill="${cols[lv]}"/>`}
-h+='<circle cx="192" cy="54" r="8" fill="#111" stroke="#fff" stroke-width="3"/><circle cx="102" cy="114" r="6" fill="#111" stroke="#fff" stroke-width="2.5"/>';
-heat.innerHTML=h;
+
 
 // language
 const btn=document.getElementById('lang'),T={en:'Norah AlShebel portfolio',ar:'نورة الشبل | ملف الأعمال'};
@@ -712,8 +673,8 @@ if(start==='ar')apply('ar');
 
 // reveal + counters
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
-const groups='.stat,.pathgrid>div,.feats>div,.steps>div,.road>div,.bring li,.sk>div,.certs>li,.trio>div,.tags li';
-const singles='section .wrap>h2,section .wrap>.chap,section .wrap>.lead,section .wrap>h3,section .wrap>p,.ch>div,.big,.sub>div,.intro,.next .top>div,.contact .wrap>div';
+const groups='.stat,.pathgrid>div,.feats>div,.steps>div,.nlists li,.sk>div,.certs>li,.trio>div,.tags li';
+const singles='section .wrap>h2,section .wrap>.chap,section .wrap>.lead,section .wrap>h3,section .wrap>p,.ch>div,.big,.sub>div,.intro,.next .wrap>div,.contact .wrap>div';
 document.querySelectorAll(singles).forEach(e=>e.classList.add('rv'));
 document.querySelectorAll(groups).forEach(e=>{e.classList.add('rv');const i=[...e.parentNode.children].indexOf(e);e.style.transitionDelay=(i*90)+'ms'});
 const count=el=>{
